@@ -1,0 +1,86 @@
+Endless library: 68 planned segments
+Segment001 kept (already validated)
+Segment002 kept (already validated)
+Segment003 kept (already validated)
+Segment004 kept (already validated)
+Segment005 kept (already validated)
+Segment006 kept (already validated)
+Segment007 kept (already validated)
+Segment008 kept (already validated)
+Segment009 kept (already validated)
+Segment010 kept (already validated)
+Segment011 kept (already validated)
+Segment012 kept (already validated)
+Segment013 kept (already validated)
+Segment014 kept (already validated)
+Segment015 kept (already validated)
+Segment016 kept (already validated)
+Segment017 kept (already validated)
+Segment018 kept (already validated)
+Segment019 kept (already validated)
+Segment020 kept (already validated)
+Segment021 kept (already validated)
+Segment022 kept (already validated)
+Segment023 kept (already validated)
+Segment024 kept (already validated)
+Segment025 kept (already validated)
+Segment026 kept (already validated)
+Segment027 ReboundPassage d=0.45: SKIPPED (Fragile release/catch window: 0), retrying with 2 hooks
+Segment027 ReboundPassage d=0.45 hooks=2 window=0.3 seed=790696
+Segment028 kept (already validated)
+Segment029 kept (already validated)
+Segment030 kept (already validated)
+Segment031 kept (already validated)
+Segment032 kept (already validated)
+Segment033 kept (already validated)
+Segment034 kept (already validated)
+Segment035 kept (already validated)
+Segment036 kept (already validated)
+Segment037 kept (already validated)
+Segment038 ReboundPassage d=0.60: SKIPPED (Fragile release/catch window: 0), retrying with 2 hooks
+Segment038 ReboundPassage d=0.60 hooks=2 window=0.26 seed=34211
+Segment039 kept (already validated)
+Segment040 kept (already validated)
+Segment041 kept (already validated)
+Segment042 kept (already validated)
+Segment043 kept (already validated)
+Segment044 kept (already validated)
+Segment045 kept (already validated)
+Segment046 kept (already validated)
+Segment047 kept (already validated)
+Segment048 Gate d=0.75: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment048 Gate d=0.75 hooks=3 window=0.34 seed=33659
+Segment049 Updraft d=0.75: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment049 Updraft d=0.75 hooks=3 window=0.34 seed=844415
+Segment050 kept (already validated)
+Segment051 ReboundPassage d=0.75: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment051 ReboundPassage d=0.75: SKIPPED (Exited playable bounds; hooks=3; start=(-3.06, -2.20); middle=(4.82, -2.55); end=(8.05, -7.05); velocity=(-0.72, -6.85); playing=True), retrying with 2 hooks
+Segment051 ReboundPassage d=0.75 hooks=2 window=0.26 seed=829967
+Segment052 kept (already validated)
+Segment053 AirPassage d=0.75: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment053 AirPassage d=0.75 hooks=3 window=0.5 seed=884225
+Segment054 AirGate d=0.75: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment054 AirGate d=0.75 hooks=3 window=0.3 seed=127290
+Segment055 MovingGate d=0.75: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment055 MovingGate d=0.75 hooks=3 window=0.34 seed=659596
+Segment056 kept (already validated)
+Segment057 kept (already validated)
+Segment058 kept (already validated)
+Segment059 kept (already validated)
+Segment060 kept (already validated)
+Segment061 Gate d=0.90: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment061 Gate d=0.90 hooks=3 window=0.26 seed=610494
+Segment062 kept (already validated)
+Segment063 kept (already validated)
+Segment064 ReboundPassage d=0.90: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment064 ReboundPassage d=0.90 hooks=3 window=0.26 seed=926008
+Segment065 kept (already validated)
+Segment066 AirPassage d=0.90: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment066 AirPassage d=0.90 hooks=3 window=0.34 seed=586924
+Segment067 AirGate d=0.90: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment067 AirGate d=0.90: SKIPPED (Fragile release/catch window: 0), retrying with 2 hooks
+Segment067 AirGate d=0.90 hooks=2 window=0.3 seed=826985
+Segment068 MovingGate d=0.90: SKIPPED (Fragile release/catch window: 0), retrying with 3 hooks
+Segment068 MovingGate d=0.90 hooks=3 window=0.3 seed=929110
+68 of 68 segments validated and listed in Assets/OctoHook/Settings/Generation/Resources/OctoEndlessLibrary.asset.
+DONE

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 7ee2678c7bbd47dab30cb928ec255cf8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/IdentityMetadataDelta.cs
+  uploadId: 1070774

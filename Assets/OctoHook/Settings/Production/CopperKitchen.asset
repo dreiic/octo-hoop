@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c1214b9f9dad4ebd96a2281cbcba238, type: 3}
+  m_Name: CopperKitchen
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Production.LevelThemeData
+  hookPrefab: {fileID: 7236431160235203423, guid: ffeb324f8c1d54074af4bb80e8abbb6d, type: 3}
+  obstaclePrefab: {fileID: 1702333374367433261, guid: c0216653c73184d739cd68020fa4f06d, type: 3}
+  bumperPrefab: {fileID: 3915803471526815600, guid: 990983442f16741f8b71cc973a1cab01, type: 3}
+  coinPrefab: {fileID: 6113085711555148265, guid: 99f7cab956adb4b888158a04004a8875, type: 3}
+  startPlatformPrefab: {fileID: 5291034895509267470, guid: a290421c926ce40ecb3740a7ebad96e9, type: 3}
+  finishLinePrefab: {fileID: 7392656075340548877, guid: ff1ff6aed3fcd456fa41dc6b45b1114d, type: 3}
+  deathZonePrefab: {fileID: 2310727096091525269, guid: c19225a5f739546af96e9d191f25b9ae, type: 3}
+  backgroundColor: {r: 0.98, g: 0.92, b: 0.78, a: 1}
+  hookColor: {r: 0.2, g: 0.75, b: 0.7, a: 1}
+  hazardColor: {r: 0.9, g: 0.28, b: 0.22, a: 1}
+  coinColor: {r: 1, g: 0.78, b: 0.15, a: 1}

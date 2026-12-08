@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 17379
+  stage: 9
+  generatorVersion: 3
+  title: Swinging Ladle
+  hint: Catch the moving ladle, then release
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 11.688938
+    height: 12.5
+  cameraStart: 0
+  cameraEnd: 0.58893824
+  goalWidth: 2.7938318
+  motif: 4
+  requireSpoon: 0
+  requireRebound: 0
+  requireAir: 0
+  placements:
+  - kind: 1
+    point: {x: -0.7359197, y: 0.9557922}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 8
+    point: {x: 3.3889382, y: -4.4907627}
+    scale: {x: 0.9977971, y: 1}
+    id: water-goal
+  - kind: 6
+    point: {x: 3.3889382, y: -5.0907626}
+    scale: {x: 1.4468058, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 9
+    point: {x: -2.1458952, y: -2.678398}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: -0.5710386, y: -2.964006}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 1.1919739, y: -2.8561285}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 3.3889382, y: -4.4907627}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.2359197
+      y: -4.144208
+      width: 5.9975014
+      height: 4.2000003
+    requiredWindow: 0.31778467
+  validation:
+    accepted: 1
+    reason: Complete MovingHook route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: A71675A5
+    generatorVersion: 3
+    holdTicks: 2e000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.53999996
+    simulatedRoutes: 20
+    collected: 3
+    maximumRopeError: 0.00000023841858
+    trace:
+    - {x: -3.0619466, y: -2.1990001}
+    - {x: -2.9842029, y: -2.212207}
+    - {x: -2.9044719, y: -2.243702}
+    - {x: -2.8228285, y: -2.293014}
+    - {x: -2.7393773, y: -2.3600097}
+    - {x: -2.6460779, y: -2.4312935}
+    - {x: -2.5396707, y: -2.500274}
+    - {x: -2.4206138, y: -2.565597}
+    - {x: -2.2889647, y: -2.6250117}
+    - {x: -2.1458952, y: -2.678398}
+    - {x: -1.9931307, y: -2.7270653}
+    - {x: -1.8324382, y: -2.7727985}
+    - {x: -1.6652408, y: -2.8167768}
+    - {x: -1.4924698, y: -2.8587132}
+    - {x: -1.3147326, y: -2.8966985}
+    - {x: -1.1325674, y: -2.9272735}
+    - {x: -0.9469482, y: -2.9483666}
+    - {x: -0.7593307, y: -2.9607646}
+    - {x: -0.5710386, y: -2.964006}
+    - {x: -0.38340133, y: -2.9578254}
+    - {x: -0.19771668, y: -2.9421575}
+    - {x: -0.015268643, y: -2.917144}
+    - {x: 0.16270216, y: -2.8831363}
+    - {x: 0.33502913, y: -2.8406885}
+    - {x: 0.5064181, y: -2.8108149}
+    - {x: 0.6778071, y: -2.7974222}
+    - {x: 0.8491961, y: -2.8005102}
+    - {x: 1.0205851, y: -2.8200788}
+    - {x: 1.1919739, y: -2.8561285}
+    - {x: 1.3633628, y: -2.908659}
+    - {x: 1.5347517, y: -2.9776702}
+    - {x: 1.7061405, y: -3.063162}
+    - {x: 1.8775294, y: -3.165135}
+    - {x: 2.0489182, y: -3.2835886}
+    - {x: 2.2203074, y: -3.418523}
+    - {x: 2.3916965, y: -3.5699382}
+    - {x: 2.5630856, y: -3.7378342}
+    - {x: 2.7344747, y: -3.9222112}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26dcbe1d53eb64b0381af169922376e8, type: 3}
+  m_Name: Stage16
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelPattern
+  motif: 3
+  hookCount: 2
+  minimumWindow: 0.2936596
+  openingScale: 0.9302469
+  movingHook: 0
+  spoon: 0
+  rebound: 1
+  air: 0
+  gate: 0
+  lowTray: 0
+  instruction: Take a breath and enjoy the swing
+  title: Slow Sunday
+  spread: 0.23170196
+  difficulty: 0.4634039

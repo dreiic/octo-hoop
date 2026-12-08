@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0a376240ba3853748b8e2a021fe54eac
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 13400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Examples/ProjectileTest.physicMaterial
+  uploadId: 1070774

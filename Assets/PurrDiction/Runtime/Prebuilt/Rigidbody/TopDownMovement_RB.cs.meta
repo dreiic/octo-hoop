@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 256d721995356ef449113be495fdc406
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Prebuilt/Rigidbody/TopDownMovement_RB.cs
+  uploadId: 1070774

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78da380c3fb7a4741971a40a02122d71, type: 3}
+  m_Name: OctoUiKit
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.OctoUiKit
+  primary: {fileID: -6429852113876469156, guid: 39e0242329775814891ef673e48ae932, type: 3}
+  panel: {fileID: 21300000, guid: 7a9f45283b1d046509a9346e90bc6a9e, type: 3}
+  ink: {fileID: -5682083783033012612, guid: 39e0242329775814891ef673e48ae932, type: 3}
+  coin: {fileID: 2211318171991514223, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  shop: {fileID: 1294846321271332230, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  calendar: {fileID: 1627666245294327043, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  wheel: {fileID: 9193740790039701779, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  settings: {fileID: -356021269268722583, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  home: {fileID: 6167307356915829658, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  hand: {fileID: -7730725520154126712, guid: 39e0242329775814891ef673e48ae932, type: 3}
+  ad: {fileID: 7904562582451400195, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  hero: {fileID: -1352091856, guid: f8c85faf5c5004376bc67fc49fe5100d, type: 3}
+  levels: {fileID: 5412813295618960320, guid: 7f9865cf6ac20f7468e13d5a5daff8ef, type: 3}
+  endless: {fileID: -7338417401194041014, guid: 39e0242329775814891ef673e48ae932, type: 3}
+  pause: {fileID: 21300000, guid: 64474ec0afc3f449aa515cf3eff387bb, type: 3}
+  display: {fileID: 11400000, guid: 7ded19e12f75042c5804aa30031bee5a, type: 2}
+  numbers: {fileID: 11400000, guid: 8e07d519ac8604d889d06a272bd19731, type: 2}

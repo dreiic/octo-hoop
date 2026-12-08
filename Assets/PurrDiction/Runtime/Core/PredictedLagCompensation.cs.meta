@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 57d858e2d75e4772ad4586cfab3cdc35
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/PredictedLagCompensation.cs
+  uploadId: 1070774

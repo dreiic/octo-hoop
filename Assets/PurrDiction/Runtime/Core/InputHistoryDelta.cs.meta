@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 91f4b94ddf994466aed2c40fb578e6a2
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/InputHistoryDelta.cs
+  uploadId: 1070774

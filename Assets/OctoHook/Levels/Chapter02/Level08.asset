@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: Level08
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 359520
+  stage: 8
+  generatorVersion: 3
+  title: Sunny Spot
+  hint: Take a breath and enjoy the swing
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 11.230549
+    height: 12.5
+  cameraStart: 0
+  cameraEnd: 0.13054824
+  goalWidth: 2.8087895
+  motif: 0
+  requireSpoon: 0
+  requireRebound: 0
+  requireAir: 0
+  placements:
+  - kind: 0
+    point: {x: -1.0529277, y: 1.1714885}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 8
+    point: {x: 2.9305482, y: -4.4045305}
+    scale: {x: 1.0031391, y: 1}
+    id: water-goal
+  - kind: 6
+    point: {x: 2.9305482, y: -5.0045304}
+    scale: {x: 1.4545518, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 9
+    point: {x: -2.0858946, y: -2.63514}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: -0.6441045, y: -2.7515593}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 0.9632244, y: -3.2549798}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 2.9305482, y: -4.4045305}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.5529277
+      y: -3.9285114
+      width: 6.2424583
+      height: 4.2
+    requiredWindow: 0.31969255
+  validation:
+    accepted: 1
+    reason: Complete Swing route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: 95A93E5E
+    generatorVersion: 3
+    holdTicks: 26000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.45999998
+    simulatedRoutes: 16
+    collected: 3
+    maximumRopeError: 0.00000023841858
+    trace:
+    - {x: -3.056797, y: -2.1990001}
+    - {x: -2.9687946, y: -2.2123027}
+    - {x: -2.8787868, y: -2.2432218}
+    - {x: -2.786954, y: -2.2915978}
+    - {x: -2.6934702, y: -2.357282}
+    - {x: -2.5984998, y: -2.4401388}
+    - {x: -2.4867165, y: -2.502976}
+    - {x: -2.3606267, y: -2.549716}
+    - {x: -2.2268012, y: -2.594074}
+    - {x: -2.0858946, y: -2.63514}
+    - {x: -1.938649, y: -2.6720693}
+    - {x: -1.7858893, y: -2.7041025}
+    - {x: -1.6285156, y: -2.73058}
+    - {x: -1.4674939, y: -2.7509565}
+    - {x: -1.3038434, y: -2.7648144}
+    - {x: -1.1386222, y: -2.7718725}
+    - {x: -0.9729114, y: -2.771992}
+    - {x: -0.80774766, y: -2.7651758}
+    - {x: -0.6441045, y: -2.7515593}
+    - {x: -0.48292872, y: -2.7314003}
+    - {x: -0.32224503, y: -2.7236526}
+    - {x: -0.16156134, y: -2.7323856}
+    - {x: -0.0008776486, y: -2.7575996}
+    - {x: 0.15980604, y: -2.7992942}
+    - {x: 0.32048973, y: -2.8574698}
+    - {x: 0.48117343, y: -2.932126}
+    - {x: 0.64185715, y: -3.0232632}
+    - {x: 0.8025408, y: -3.130881}
+    - {x: 0.9632244, y: -3.2549798}
+    - {x: 1.123908, y: -3.3955593}
+    - {x: 1.27471, y: -3.5192993}
+    - {x: 1.3674438, y: -3.5174026}
+    - {x: 1.4601853, y: -3.5321114}
+    - {x: 1.5529268, y: -3.563301}
+    - {x: 1.6456683, y: -3.6109715}
+    - {x: 1.7384098, y: -3.6751227}
+    - {x: 1.8311512, y: -3.7557547}
+    - {x: 1.9238927, y: -3.8528676}

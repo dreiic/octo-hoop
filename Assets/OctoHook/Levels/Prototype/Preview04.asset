@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 8091
+  stage: 4
+  generatorVersion: 1
+  title: Catch the rhythm
+  hint: Release, then press again to catch the next ring.
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -6.4
+    width: 13.67921
+    height: 11.9
+  cameraStart: 0
+  cameraEnd: 3.179209
+  goalWidth: 2.016
+  placements:
+  - kind: 0
+    point: {x: -0.83899426, y: 1.2469442}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 0
+    point: {x: 2.1429105, y: 1.4071409}
+    scale: {x: 1, y: 1}
+    id: hook-1
+  - kind: 8
+    point: {x: 5.979209, y: -4.3173823}
+    scale: {x: 0.72, y: 1}
+    id: water-goal
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 9
+    point: {x: -1.4869001, y: -2.8241477}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: 0.7277705, y: -2.9041686}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 3.3928342, y: -2.9615583}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 2.1429105, y: 1.4071409}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.3389943
+      y: -3.8530557
+      width: 5.981905
+      height: 4.2
+    requiredWindow: 0.22
+  - hookIndex: 1
+    entry: {x: 0.042910576, y: -1.7928592}
+    exitTarget: {x: 5.979209, y: -4.3173823}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -0.35708952
+      y: -3.6928592
+      width: 5.91515
+      height: 4.2
+    requiredWindow: 0.22
+  validation:
+    accepted: 1
+    reason: Full route and all three pickups replayed with actual collision callbacks
+    physicsHash: 3F15033F
+    layoutHash: 7BFFA19A
+    generatorVersion: 1
+    holdTicks: 2a0000001e000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.29999998
+    simulatedRoutes: 125
+    collected: 3
+    maximumRopeError: 0.00000047683716
+    trace:
+    - {x: -3.058597, y: -2.1990001}
+    - {x: -2.9741797, y: -2.2123048}
+    - {x: -2.887732, y: -2.2434304}
+    - {x: -2.7993548, y: -2.2921696}
+    - {x: -2.709199, y: -2.3583753}
+    - {x: -2.6174338, y: -2.4418972}
+    - {x: -2.5136948, y: -2.519878}
+    - {x: -2.3895628, y: -2.5726514}
+    - {x: -2.2568328, y: -2.6238832}
+    - {x: -2.1160643, y: -2.672579}
+    - {x: -1.967906, y: -2.7177913}
+    - {x: -1.8130968, y: -2.7586386}
+    - {x: -1.6524607, y: -2.7943237}
+    - {x: -1.4869001, y: -2.8241477}
+    - {x: -1.317387, y: -2.8475292}
+    - {x: -1.1449496, y: -2.864012}
+    - {x: -0.9706591, y: -2.8732781}
+    - {x: -0.79561377, y: -2.8751533}
+    - {x: -0.6208925, y: -2.8696077}
+    - {x: -0.4475087, y: -2.8567505}
+    - {x: -0.27644658, y: -2.836818}
+    - {x: -0.108651206, y: -2.8101695}
+    - {x: 0.058521092, y: -2.7959669}
+    - {x: 0.2256934, y: -2.798245}
+    - {x: 0.39286572, y: -2.817004}
+    - {x: 0.56003803, y: -2.8522437}
+    - {x: 0.7277705, y: -2.9041686}
+    - {x: 0.8990398, y: -2.9632857}
+    - {x: 1.0789579, y: -3.0105338}
+    - {x: 1.2647995, y: -3.051196}
+    - {x: 1.4555831, y: -3.0845652}
+    - {x: 1.650258, y: -3.1100633}
+    - {x: 1.8477181, y: -3.1272504}
+    - {x: 2.0468173, y: -3.1358325}
+    - {x: 2.2463868, y: -3.135671}
+    - {x: 2.4452868, y: -3.126777}
+    - {x: 2.6424224, y: -3.1093102}
+    - {x: 2.8367298, y: -3.0835671}
+    - {x: 3.0271912, y: -3.0499756}
+    - {x: 3.2128522, y: -3.0090868}
+    - {x: 3.3928342, y: -2.9615583}
+    - {x: 3.5683248, y: -2.914513}
+    - {x: 3.744086, y: -2.8848274}
+    - {x: 3.9198472, y: -2.8716223}
+    - {x: 4.095608, y: -2.8748982}
+    - {x: 4.2713695, y: -2.8946548}
+    - {x: 4.4471307, y: -2.9308922}
+    - {x: 4.622892, y: -2.9836104}
+    - {x: 4.798653, y: -3.0528092}
+    - {x: 4.9744143, y: -3.138489}
+    - {x: 5.1501756, y: -3.2406497}
+    - {x: 5.325937, y: -3.359291}
+    - {x: 5.501698, y: -3.4944134}
+    - {x: 5.6774592, y: -3.6460164}
+    - {x: 5.8532205, y: -3.8141003}

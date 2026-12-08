@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: b6627522d1eae72418d04ff9ccbb584b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Editor/CustomPredictedPrefabDrawer.cs
+  uploadId: 1070774

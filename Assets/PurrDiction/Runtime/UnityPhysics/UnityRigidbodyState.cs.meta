@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: eb0d1e534abb41699b36fc359eaf681e
+timeCreated: 1737658749
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/UnityPhysics/UnityRigidbodyState.cs
+  uploadId: 1070774

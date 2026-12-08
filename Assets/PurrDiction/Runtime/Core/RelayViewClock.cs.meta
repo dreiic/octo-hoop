@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: bcee2998ae3fe44fc97e523499c700d6
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/RelayViewClock.cs
+  uploadId: 1070774

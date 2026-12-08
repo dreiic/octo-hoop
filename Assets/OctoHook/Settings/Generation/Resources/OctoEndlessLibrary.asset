@@ -1,0 +1,425 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35a8d8f49f20a4744a82e0c6be3b9f9c, type: 3}
+  m_Name: OctoEndlessLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.SegmentLibrary
+  catalog: {fileID: 11400000, guid: d179087bfc252487f81565218b697164, type: 2}
+  physics: {fileID: 11400000, guid: 484fc07ab254245c9905dd87dd6779d2, type: 2}
+  entries:
+  - level: {fileID: 11400000, guid: 91e60c1b6dc30400f8c9a6ad5331c2b4, type: 2}
+    info:
+      difficulty: 0
+      skills: 1
+      unlockAt: 1
+      motif: Swing
+  - level: {fileID: 11400000, guid: fe0332bc1091944e3bfb59ac0ae223d5, type: 2}
+    info:
+      difficulty: 0
+      skills: 32
+      unlockAt: 3
+      motif: Spoon
+  - level: {fileID: 11400000, guid: 36310d33f2bc94b64812e0f2987eab6c, type: 2}
+    info:
+      difficulty: 0
+      skills: 512
+      unlockAt: 4
+      motif: Rebound
+  - level: {fileID: 11400000, guid: 8a9a315ad66a245ffaa4e9e4a43f6327, type: 2}
+    info:
+      difficulty: 0.15
+      skills: 1
+      unlockAt: 1
+      motif: Swing
+  - level: {fileID: 11400000, guid: c4776478b8f13427da35b67d03339f44, type: 2}
+    info:
+      difficulty: 0.15
+      skills: 32
+      unlockAt: 3
+      motif: Spoon
+  - level: {fileID: 11400000, guid: dd93bf9b5ceb44ef5b886bbe75f2c17f, type: 2}
+    info:
+      difficulty: 0.15
+      skills: 512
+      unlockAt: 4
+      motif: Rebound
+  - level: {fileID: 11400000, guid: 6af30d59940114858bb7dd13ec01b5a5, type: 2}
+    info:
+      difficulty: 0.15
+      skills: 256
+      unlockAt: 5
+      motif: MovingHook
+  - level: {fileID: 11400000, guid: 814d790bdede649a49f03ad8856f41f5, type: 2}
+    info:
+      difficulty: 0.15
+      skills: 1024
+      unlockAt: 6
+      motif: LowPassage
+  - level: {fileID: 11400000, guid: cd6b76f0301d9410a9d0956f7e780e30, type: 2}
+    info:
+      difficulty: 0.15
+      skills: 128
+      unlockAt: 7
+      motif: Gate
+  - level: {fileID: 11400000, guid: a568bc14a28d647c9b9b8bf4e42c01a9, type: 2}
+    info:
+      difficulty: 0.15
+      skills: 64
+      unlockAt: 8
+      motif: Updraft
+  - level: {fileID: 11400000, guid: 3567978c02a754d7196ddcf67bc0beb8, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 1
+      unlockAt: 1
+      motif: Swing
+  - level: {fileID: 11400000, guid: 162b81ed2e7e844ebb4595c9e324ba71, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 32
+      unlockAt: 3
+      motif: Spoon
+  - level: {fileID: 11400000, guid: 6b27502bde3bc4841b2fc498ba41e1b0, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 512
+      unlockAt: 4
+      motif: Rebound
+  - level: {fileID: 11400000, guid: a302d9b8d4aaa4fb49917d0088670745, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 256
+      unlockAt: 5
+      motif: MovingHook
+  - level: {fileID: 11400000, guid: f35afbdc619b14dcf8ec752d4ab0472e, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 1024
+      unlockAt: 6
+      motif: LowPassage
+  - level: {fileID: 11400000, guid: e633824d0b7d041f98fb0b9d5b84544e, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 128
+      unlockAt: 7
+      motif: Gate
+  - level: {fileID: 11400000, guid: 7d0d10b8eef204b2da46730e769a5ca7, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 64
+      unlockAt: 8
+      motif: Updraft
+  - level: {fileID: 11400000, guid: ef00463ff66784fd7922fb02d54c15a9, type: 2}
+    info:
+      difficulty: 0.3
+      skills: 1536
+      unlockAt: 9
+      motif: ReboundPassage
+  - level: {fileID: 11400000, guid: 23779dd8401df47cdb3b49bfec531363, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 1
+      unlockAt: 1
+      motif: Swing
+  - level: {fileID: 11400000, guid: 6633b1cd6e9954588a3bcb2821bede0c, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 32
+      unlockAt: 3
+      motif: Spoon
+  - level: {fileID: 11400000, guid: 60202e80471b24ff48c798ccda698aa1, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 512
+      unlockAt: 4
+      motif: Rebound
+  - level: {fileID: 11400000, guid: d6b0cea319b404441afca3826bfaa5a0, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 256
+      unlockAt: 5
+      motif: MovingHook
+  - level: {fileID: 11400000, guid: 88ba325594e7043e7b00e3e20f5da8c4, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 1024
+      unlockAt: 6
+      motif: LowPassage
+  - level: {fileID: 11400000, guid: 039c905f9297348d6a66e5e56ebeeaf6, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 128
+      unlockAt: 7
+      motif: Gate
+  - level: {fileID: 11400000, guid: 70e33a831917d4b18bf0a472f985c1f0, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 64
+      unlockAt: 8
+      motif: Updraft
+  - level: {fileID: 11400000, guid: 260cd21f791b4402b842d466a3049cd6, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 160
+      unlockAt: 9
+      motif: SpoonGate
+  - level: {fileID: 11400000, guid: 63e9873911eaf49b09db0b49fc80a7ed, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 1536
+      unlockAt: 9
+      motif: ReboundPassage
+  - level: {fileID: 11400000, guid: 59280b0ca52fe4a319cfa070b4dedc08, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 288
+      unlockAt: 9
+      motif: MovingSpoon
+  - level: {fileID: 11400000, guid: ec35ebd805bea4b83ad7c2bd4497d52d, type: 2}
+    info:
+      difficulty: 0.45
+      skills: 1088
+      unlockAt: 9
+      motif: AirPassage
+  - level: {fileID: 11400000, guid: dd50ce31e69d24ebab2b016cf71471cc, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 1
+      unlockAt: 1
+      motif: Swing
+  - level: {fileID: 11400000, guid: 1f215ad9b79474a88a592cde800fa931, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 32
+      unlockAt: 3
+      motif: Spoon
+  - level: {fileID: 11400000, guid: 6630edbcac8334756ad8860ad8cd5f2d, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 512
+      unlockAt: 4
+      motif: Rebound
+  - level: {fileID: 11400000, guid: 8cb71f48385dc4ea28de2cd0bee63476, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 256
+      unlockAt: 5
+      motif: MovingHook
+  - level: {fileID: 11400000, guid: 34044be2f88044a6e8f8849711bb75a7, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 1024
+      unlockAt: 6
+      motif: LowPassage
+  - level: {fileID: 11400000, guid: 0551f9b615da74c25b1d5215d5c1c60f, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 128
+      unlockAt: 7
+      motif: Gate
+  - level: {fileID: 11400000, guid: 5d9e934ee718f4454865ac63b96d0227, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 64
+      unlockAt: 8
+      motif: Updraft
+  - level: {fileID: 11400000, guid: 974b6ddd408f348a3a6c8f703c930d7e, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 160
+      unlockAt: 9
+      motif: SpoonGate
+  - level: {fileID: 11400000, guid: 18738e817fb094252a2d5a01d4d2c101, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 1536
+      unlockAt: 9
+      motif: ReboundPassage
+  - level: {fileID: 11400000, guid: 1894f46df059e4be1b2c70ec13130430, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 288
+      unlockAt: 9
+      motif: MovingSpoon
+  - level: {fileID: 11400000, guid: b6d57dd3177f54f00addc5f6bfb56765, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 1088
+      unlockAt: 9
+      motif: AirPassage
+  - level: {fileID: 11400000, guid: 6b2298f1cd272404ca0cf01646758e61, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 192
+      unlockAt: 10
+      motif: AirGate
+  - level: {fileID: 11400000, guid: 35c04464578534a8ca4f51de1e9133d8, type: 2}
+    info:
+      difficulty: 0.6
+      skills: 384
+      unlockAt: 10
+      motif: MovingGate
+  - level: {fileID: 11400000, guid: a58cebd85293b40c0bd78b79bcdae6ca, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 1
+      unlockAt: 1
+      motif: Swing
+  - level: {fileID: 11400000, guid: 2cee4717dbb824455b9556bbf2c991c8, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 32
+      unlockAt: 3
+      motif: Spoon
+  - level: {fileID: 11400000, guid: 909de55cd6e774879aefd1355eb8ffda, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 512
+      unlockAt: 4
+      motif: Rebound
+  - level: {fileID: 11400000, guid: c89d2ddc1cc5644ad9e0441386c2638e, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 256
+      unlockAt: 5
+      motif: MovingHook
+  - level: {fileID: 11400000, guid: b2415555dfc38497fb2d06862d8c2e5d, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 1024
+      unlockAt: 6
+      motif: LowPassage
+  - level: {fileID: 11400000, guid: 7bb237f7d495941bcb79def3a4cc2d2c, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 128
+      unlockAt: 7
+      motif: Gate
+  - level: {fileID: 11400000, guid: da148b715a9e54628801b1e45f9e01e7, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 64
+      unlockAt: 8
+      motif: Updraft
+  - level: {fileID: 11400000, guid: 536992f983dff49fb9309d8827e4be6f, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 160
+      unlockAt: 9
+      motif: SpoonGate
+  - level: {fileID: 11400000, guid: 53225a215c3134dc88245b594b77a55d, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 1536
+      unlockAt: 9
+      motif: ReboundPassage
+  - level: {fileID: 11400000, guid: 9930dd7f6a8d94f8dbc2cb86650b0bba, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 288
+      unlockAt: 9
+      motif: MovingSpoon
+  - level: {fileID: 11400000, guid: 30aa78743ba52489a956d0056b5c22f4, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 1088
+      unlockAt: 9
+      motif: AirPassage
+  - level: {fileID: 11400000, guid: 7fc066ff8e6ab4e269525e2d33235410, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 192
+      unlockAt: 10
+      motif: AirGate
+  - level: {fileID: 11400000, guid: d807748d6efea4cb0a4146b13a6905ad, type: 2}
+    info:
+      difficulty: 0.75
+      skills: 384
+      unlockAt: 10
+      motif: MovingGate
+  - level: {fileID: 11400000, guid: 4137ab73e1a004e50bec80041182e660, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 1
+      unlockAt: 1
+      motif: Swing
+  - level: {fileID: 11400000, guid: 5dcddfdf83ebd4e61a27fd5969c840cd, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 32
+      unlockAt: 3
+      motif: Spoon
+  - level: {fileID: 11400000, guid: 2921fc6d10e9d4b2a87134bc3ebdf7be, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 512
+      unlockAt: 4
+      motif: Rebound
+  - level: {fileID: 11400000, guid: 062a8f821d6ad490f82c834902891607, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 256
+      unlockAt: 5
+      motif: MovingHook
+  - level: {fileID: 11400000, guid: a9ea65625eb7c436fa879855444d883d, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 1024
+      unlockAt: 6
+      motif: LowPassage
+  - level: {fileID: 11400000, guid: d41678b8999f9430a847c7332775e3b6, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 128
+      unlockAt: 7
+      motif: Gate
+  - level: {fileID: 11400000, guid: cd1e3d3201fc24668b464f3a6dcac8a2, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 64
+      unlockAt: 8
+      motif: Updraft
+  - level: {fileID: 11400000, guid: 238d1afbae7e9495dac6335423483eda, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 160
+      unlockAt: 9
+      motif: SpoonGate
+  - level: {fileID: 11400000, guid: b379d8adb036b4805aee83fa395d68ac, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 1536
+      unlockAt: 9
+      motif: ReboundPassage
+  - level: {fileID: 11400000, guid: ebc5ae2a2348d42a6a0fe4a6f5ad835f, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 288
+      unlockAt: 9
+      motif: MovingSpoon
+  - level: {fileID: 11400000, guid: 9a77705df45a94584a06185ca75928f4, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 1088
+      unlockAt: 9
+      motif: AirPassage
+  - level: {fileID: 11400000, guid: 1344d082d0c834fe7a33375d69a17da0, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 192
+      unlockAt: 10
+      motif: AirGate
+  - level: {fileID: 11400000, guid: b2e787e90eb994195a35caa9cfe43c7e, type: 2}
+    info:
+      difficulty: 0.9
+      skills: 384
+      unlockAt: 10
+      motif: MovingGate

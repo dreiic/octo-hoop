@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 28965
+  stage: 15
+  generatorVersion: 3
+  title: Open Sesame
+  hint: Touch the amber switch before the water
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 11.567985
+    height: 12.5
+  cameraStart: 0
+  cameraEnd: 0.46798444
+  goalWidth: 2.6364374
+  motif: 5
+  requireSpoon: 0
+  requireRebound: 0
+  requireAir: 0
+  placements:
+  - kind: 0
+    point: {x: -0.8008312, y: 1.1750336}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 8
+    point: {x: 3.2679844, y: -4.4971666}
+    scale: {x: 0.94158477, y: 1}
+    id: water-goal
+  - kind: 6
+    point: {x: 3.2679844, y: -5.0971665}
+    scale: {x: 1.3652979, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 5
+    point: {x: 0.87033767, y: -2.772327}
+    scale: {x: 1, y: 1}
+    id: open-passage
+  - kind: 9
+    point: {x: -2.1321702, y: -2.6856098}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: -0.62450016, y: -2.9049094}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 1.0314271, y: -2.8122306}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 3.2679844, y: -4.4971666}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.3008313
+      y: -3.9249663
+      width: 6.286754
+      height: 4.2
+    requiredWindow: 0.29770884
+  validation:
+    accepted: 1
+    reason: Complete Gate route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: 2EF023C3
+    generatorVersion: 3
+    holdTicks: 2e000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.53999996
+    simulatedRoutes: 21
+    collected: 3
+    maximumRopeError: 0.00000047683716
+    trace:
+    - {x: -3.0595188, y: -2.1990001}
+    - {x: -2.9769347, y: -2.2122736}
+    - {x: -2.8923285, y: -2.2434926}
+    - {x: -2.805789, y: -2.292375}
+    - {x: -2.7174253, y: -2.3587933}
+    - {x: -2.6273994, y: -2.4425948}
+    - {x: -2.5272412, y: -2.5258498}
+    - {x: -2.404311, y: -2.580746}
+    - {x: -2.2724416, y: -2.6343484}
+    - {x: -2.1321702, y: -2.6856098}
+    - {x: -1.9841285, y: -2.7335258}
+    - {x: -1.8290445, y: -2.7771564}
+    - {x: -1.6677378, y: -2.815643}
+    - {x: -1.5011139, y: -2.8482275}
+    - {x: -1.3301542, y: -2.8742683}
+    - {x: -1.1559043, y: -2.8932528}
+    - {x: -0.9794591, y: -2.9048095}
+    - {x: -0.8019471, y: -2.9087179}
+    - {x: -0.62450016, y: -2.9049094}
+    - {x: -0.4481779, y: -2.893463}
+    - {x: -0.2740075, y: -2.8745944}
+    - {x: -0.10297839, y: -2.84865}
+    - {x: 0.0639737, y: -2.8160994}
+    - {x: 0.22597997, y: -2.7775207}
+    - {x: 0.3870694, y: -2.751501}
+    - {x: 0.5481588, y: -2.7419622}
+    - {x: 0.70924824, y: -2.7489042}
+    - {x: 0.87033767, y: -2.772327}
+    - {x: 1.0314271, y: -2.8122306}
+    - {x: 1.1925166, y: -2.868615}
+    - {x: 1.353606, y: -2.9414802}
+    - {x: 1.5146954, y: -3.030826}
+    - {x: 1.6757848, y: -3.136653}
+    - {x: 1.8368742, y: -3.2589605}
+    - {x: 1.9979637, y: -3.397749}
+    - {x: 2.159053, y: -3.553018}
+    - {x: 2.3201425, y: -3.7247682}
+    - {x: 2.481232, y: -3.912999}

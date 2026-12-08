@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47933f1c73f8e47e599ef87c0f5206ae, type: 3}
+  m_Name: Physics
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.OctoPhysicsProfile
+  gravityScale: 1.05
+  hookReach: 4.75
+  firstImpulse: 3.2
+  assistance: 2.2
+  assistedSpeed: 6.4
+  safetySpeed: 13
+  buffer: 0.22
+  selectionHysteresis: 0.3
+  releasedAnchorCooldown: 0.45
+  strandedGrace: 2.5

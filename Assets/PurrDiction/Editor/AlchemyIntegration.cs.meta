@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 1e71e484b34a4b65a47ff32ef2e32b8f
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Editor/AlchemyIntegration.cs
+  uploadId: 1070774

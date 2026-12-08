@@ -1,0 +1,22 @@
+DONE PASS 2000 deterministic seed pairs and 80 all-drop aspect replays.
+Runtime level 1 completed, drops=3, next=True
+Runtime level 2 completed, drops=3, next=True
+Runtime level 3 completed, drops=3, next=True
+Runtime level 4 completed, drops=3, next=True
+Runtime level 5 completed, drops=3, next=True
+Runtime level 6 completed, drops=3, next=True
+Runtime level 7 completed, drops=3, next=True
+Runtime level 8 completed, drops=3, next=True
+Runtime level 9 completed, drops=3, next=True
+Runtime level 10 completed, drops=3, next=True
+Runtime level 11 completed, drops=3, next=True
+Runtime level 12 completed, drops=3, next=True
+Runtime level 13 completed, drops=3, next=True
+Runtime level 14 completed, drops=3, next=True
+Runtime level 15 completed, drops=3, next=True
+Runtime level 16 completed, drops=3, next=True
+Runtime level 17 completed, drops=3, next=True
+Runtime level 18 completed, drops=3, next=True
+Runtime level 19 completed, drops=3, next=True
+Runtime level 20 completed, drops=3, next=True
+PASS actual Play/Next across all twenty scenes, stage-9 Retry, pause/resume, score persistence, selector locks, Home and finale.

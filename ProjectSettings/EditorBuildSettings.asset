@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/OctoHook.unity
+    guid: ab4e69004a39c41fa9af485cc2474ba9
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/FirstSplash.unity
+    guid: 5a7e7005a723a416faa25ca8140eb5bc
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/TwoRoutes.unity
+    guid: 052c2a2eb87924ba8a51477ce0f0fbc5
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/SpoonHop.unity
+    guid: c48fe525229bc4a4ea82931cee62dc02
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/MovingLadle.unity
+    guid: c284370e147ef4b09a95508e981ad8e7
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/OpenPassage.unity
+    guid: 6db93f0dbb52e4c759c5ceb5555780ac
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/KitchenPuzzle.unity
+    guid: cee717321deee4319bd3bfa216d73953
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/AirCurrent.unity
+    guid: e19e003bd4762410f9c98ea14b4994e4
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/Precision.unity
+    guid: 24ea48c8cfc7a4fc3a521af2eedae34f
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/KitchenDash.unity
+    guid: 26026416f03894e18bd18637d6a42bd3
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/KitchenFinale.unity
+    guid: 6cd3a2573a3c84488a9ed0ffd821cb15
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/GeneratedKitchen.unity
+    guid: e60743c88193241bdb933dedf9ed5956
+  - enabled: 1
+    path: Assets/OctoHook/Scenes/OctoEndless.unity
+    guid: 73e0caf2732824aa49edb83ee12ce3aa
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 15448
+  stage: 8
+  generatorVersion: 3
+  title: Tea Break
+  hint: Take a breath and enjoy the swing
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 14.0266695
+    height: 13
+  cameraStart: 0
+  cameraEnd: 2.926669
+  goalWidth: 2.938024
+  motif: 3
+  requireSpoon: 0
+  requireRebound: 1
+  requireAir: 0
+  placements:
+  - kind: 0
+    point: {x: -1.0251011, y: 1.119252}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 6
+    point: {x: 5.726669, y: -4.929695}
+    scale: {x: 1.5214769, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 3
+    point: {x: 1.2847425, y: -3.2480726}
+    scale: {x: 1, y: 1}
+    id: mitt-recovery
+  - kind: 8
+    point: {x: 5.726669, y: -4.329695}
+    scale: {x: 1.0492944, y: 1}
+    id: water-goal
+  - kind: 9
+    point: {x: -1.3109465, y: -2.7847116}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: 0.85233605, y: -2.6390667}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 3.062673, y: -1.692003}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 5.726669, y: -4.329695}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.5251012
+      y: -3.980748
+      width: 6.120701
+      height: 4.2
+    requiredWindow: 0.33617657
+  validation:
+    accepted: 1
+    reason: Complete Rebound route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: 93577A08
+    generatorVersion: 3
+    holdTicks: 2e000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.7
+    simulatedRoutes: 26
+    collected: 3
+    maximumRopeError: 0.00000023841858
+    trace:
+    - {x: -3.057462, y: -2.1990001}
+    - {x: -2.9707873, y: -2.212333}
+    - {x: -2.8820786, y: -2.2433345}
+    - {x: -2.7914982, y: -2.291851}
+    - {x: -2.6992228, y: -2.3577263}
+    - {x: -2.6054199, y: -2.4408185}
+    - {x: -2.4961512, y: -2.5082333}
+    - {x: -2.370757, y: -2.5565944}
+    - {x: -2.2373567, y: -2.60272}
+    - {x: -2.0965934, y: -2.6456575}
+    - {x: -1.949202, y: -2.6845193}
+    - {x: -1.796004, y: -2.7185009}
+    - {x: -1.6379031, y: -2.7468977}
+    - {x: -1.475873, y: -2.7691207}
+    - {x: -1.3109465, y: -2.7847116}
+    - {x: -1.1442001, y: -2.79335}
+    - {x: -0.97673786, y: -2.7948632}
+    - {x: -0.80963826, y: -2.789228}
+    - {x: -0.64390945, y: -2.7765574}
+    - {x: -0.48052955, y: -2.757097}
+    - {x: -0.320436, y: -2.7312136}
+    - {x: -0.1645106, y: -2.6993895}
+    - {x: -0.013567175, y: -2.6622078}
+    - {x: 0.13165852, y: -2.6203399}
+    - {x: 0.27579406, y: -2.5911236}
+    - {x: 0.4199296, y: -2.5783882}
+    - {x: 0.5640651, y: -2.5821335}
+    - {x: 0.7082006, y: -2.6023598}
+    - {x: 0.85233605, y: -2.6390667}
+    - {x: 0.9964715, y: -2.6922545}
+    - {x: 1.140607, y: -2.761923}
+    - {x: 1.2866747, y: -2.709058}
+    - {x: 1.4346747, y: -2.533659}
+    - {x: 1.5826747, y: -2.3747408}
+    - {x: 1.7306747, y: -2.2323034}
+    - {x: 1.8786747, y: -2.1063468}
+    - {x: 2.0266747, y: -1.9968711}
+    - {x: 2.1746745, y: -1.9038761}
+    - {x: 2.3226743, y: -1.827362}
+    - {x: 2.470674, y: -1.7673285}
+    - {x: 2.6186738, y: -1.723776}
+    - {x: 2.7666736, y: -1.6967041}
+    - {x: 2.9146733, y: -1.6861132}
+    - {x: 3.062673, y: -1.692003}
+    - {x: 3.2106729, y: -1.7143737}
+    - {x: 3.3586726, y: -1.7532251}
+    - {x: 3.5066724, y: -1.8085573}
+    - {x: 3.6546721, y: -1.8803703}
+    - {x: 3.802672, y: -1.968664}
+    - {x: 3.9506717, y: -2.0734386}
+    - {x: 4.0986714, y: -2.194694}
+    - {x: 4.246671, y: -2.3324304}
+    - {x: 4.394671, y: -2.4866474}
+    - {x: 4.5426707, y: -2.6573453}
+    - {x: 4.6906705, y: -2.844524}
+    - {x: 4.8386703, y: -3.0481832}
+    - {x: 4.98667, y: -3.2683234}
+    - {x: 5.13467, y: -3.5049446}
+    - {x: 5.2826695, y: -3.7580464}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9c8ae9b7c4234e03a846784eb01e53c, type: 3}
+  m_Name: trail_mint
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Production.CosmeticItemSO
+  id: trail_mint
+  displayName: Seafoam Rope
+  kind: 1
+  unlock: 1
+  coinCost: 200
+  requiredLevel: 5
+  requiredAds: 3
+  sprite: {fileID: 0}
+  color: {r: 0.62, g: 1, b: 0.81, a: 1}

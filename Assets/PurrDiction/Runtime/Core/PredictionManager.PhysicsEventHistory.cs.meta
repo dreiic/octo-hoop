@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 8f9dd2f51fc54a21b1b7ac5f786cba71
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/PredictionManager.PhysicsEventHistory.cs
+  uploadId: 1070774

@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: f877a61352ba4b4a869386cf5acd0035
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/Il2CppSetOptionAttribute.cs
+  uploadId: 1070774

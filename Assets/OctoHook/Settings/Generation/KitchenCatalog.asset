@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67f113197aa4f4f13a43390e5fd9d6ab, type: 3}
+  m_Name: KitchenCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelObjectCatalog
+  playerPrefab: {fileID: 3866736406021923944, guid: 69b8db3e2402d474584436711c55aac5, type: 3}
+  entries:
+  - kind: 0
+    prefab: {fileID: 6669176918684237151, guid: 18769c8264c7f423facf42c37150cf37, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -0.5999609
+      y: -0.35496095
+      width: 1.2899219
+      height: 1.389961
+    interactionPoint: {x: 0, y: 0}
+  - kind: 1
+    prefab: {fileID: 3599509209534071787, guid: 230aa77f12fae461e970893104dcda73, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -0.79031247
+      y: -2.0203125
+      width: 2.220625
+      height: 2.8653126
+    interactionPoint: {x: 0.14, y: -0.69}
+  - kind: 2
+    prefab: {fileID: 2314369337582942065, guid: 76fd4a110e2784506a0e7a47fa0f1e1f, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -1.3942188
+      y: -1.5042188
+      width: 2.8084376
+      height: 2.8084376
+    interactionPoint: {x: -0.72, y: 0.04}
+  - kind: 3
+    prefab: {fileID: 578974940295444492, guid: baae062b7044148f8b0d26cf57d79484, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -1.06
+      y: -0.17
+      width: 2.12
+      height: 0.35500002
+    interactionPoint: {x: 0, y: 0.14}
+  - kind: 4
+    prefab: {fileID: 6098437866976347512, guid: 5ad4982f40c9b4afd9dfb5a67eb85ea5, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -0.96937495
+      y: -1.1999999
+      width: 1.9387499
+      height: 3.5424995
+    interactionPoint: {x: 0, y: 1.275}
+  - kind: 5
+    prefab: {fileID: 4831387645822331618, guid: e67b3db0e7ef14745bd3e08c112c3edd, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -0.46500003
+      y: -0.32499987
+      width: 2.315
+      height: 1.9699998
+    interactionPoint: {x: 0, y: 0}
+  - kind: 6
+    prefab: {fileID: 1099779828355192002, guid: 3c5de3038337c40ef909e8ebccf05938, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -1.1
+      y: -0.35
+      width: 2.2
+      height: 0.35
+    interactionPoint: {x: 0, y: 0}
+  - kind: 7
+    prefab: {fileID: 2454926482742478836, guid: 5eba7ce84c854481c9be747f1935532a, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -1.1
+      y: -0.35
+      width: 2.2
+      height: 0.35
+    interactionPoint: {x: 0, y: 0}
+  - kind: 8
+    prefab: {fileID: 8717466166604747853, guid: 36eee7edc444447d88a1511ee52babcb, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -2.7888436
+      y: -0.914375
+      width: 5.5776873
+      height: 1.82875
+    interactionPoint: {x: 0, y: -0.155}
+  - kind: 9
+    prefab: {fileID: 8176074448406261580, guid: 71459099004d04108a39706a0d3af31f, type: 3}
+    envelope:
+      serializedVersion: 2
+      x: -0.46535155
+      y: -0.46535155
+      width: 0.9307031
+      height: 0.9307031
+    interactionPoint: {x: 0, y: 0}

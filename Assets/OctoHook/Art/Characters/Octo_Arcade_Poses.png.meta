@@ -1,0 +1,447 @@
+fileFormatVersion: 2
+guid: f8c85faf5c5004376bc67fc49fe5100d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4712688782791204282
+    second: Octo_Arcade_Poses_0
+  - first:
+      213: 4707405591754292872
+    second: Octo_Arcade_Poses_1
+  - first:
+      213: -6666315789461800532
+    second: Octo_Arcade_Poses_2
+  - first:
+      213: -3844973370752115271
+    second: Octo_Arcade_Poses_3
+  - first:
+      213: 3163877099733032657
+    second: Octo_Arcade_Poses_4
+  - first:
+      213: -8186519448313279042
+    second: Octo_Arcade_Poses_5
+  - first:
+      213: -4828067086262975025
+    second: Octo_Arcade_Poses_6
+  - first:
+      213: 3454764525696240461
+    second: Octo_Arcade_Poses_7
+  - first:
+      213: -2066842577128860828
+    second: Octo_Arcade_Poses_8
+  - first:
+      213: 7937586757012851719
+    second: Octo_Arcade_Poses_9
+  - first:
+      213: -3937902532998829567
+    second: Octo_Arcade_Poses_10
+  - first:
+      213: -5657435504157294786
+    second: Octo_Arcade_Poses_11
+  - first:
+      213: 8979410803234750930
+    second: Octo_Arcade_Poses_12
+  - first:
+      213: 4975328389262696176
+    second: Octo_Arcade_Poses_13
+  - first:
+      213: -5387503847662475330
+    second: Octo_Arcade_Poses_14
+  - first:
+      213: -1305684670514379
+    second: Octo_Arcade_Poses_15
+  - first:
+      213: 8613132080778651851
+    second: Octo_Arcade_Poses_16
+  - first:
+      213: -3412811346814744803
+    second: Octo_Arcade_Poses_17
+  - first:
+      213: -6503261472352240359
+    second: Octo_Arcade_Poses_18
+  - first:
+      213: 4457773690692199675
+    second: Octo_Arcade_Poses_19
+  - first:
+      213: 996980043837315879
+    second: Octo_Arcade_Poses_20
+  - first:
+      213: 2388166038551799109
+    second: Octo_Arcade_Poses_21
+  - first:
+      213: 8224219498447366012
+    second: Octo_Arcade_Poses_22
+  - first:
+      213: 5985188059301813152
+    second: Octo_Arcade_Poses_23
+  - first:
+      213: -4631377985993226905
+    second: Octo_Arcade_Poses_24
+  - first:
+      213: 5458218462412844798
+    second: Octo_Arcade_Poses_25
+  - first:
+      213: 1913454008111450831
+    second: Octo_Arcade_Poses_26
+  - first:
+      213: -8141936158313547813
+    second: Octo_Arcade_Poses_27
+  - first:
+      213: -586907943977567929
+    second: Octo_Arcade_Poses_28
+  - first:
+      213: -139439869634410217
+    second: Octo_Arcade_Poses_29
+  - first:
+      213: -3791112592977579206
+    second: Octo_Arcade_Poses_30
+  - first:
+      213: 5899175154718670672
+    second: Octo_Arcade_Poses_31
+  - first:
+      213: 8761354363422509580
+    second: Octo_Arcade_Poses_32
+  - first:
+      213: -8737920917135860438
+    second: Octo_Arcade_Poses_33
+  - first:
+      213: 5165582592482951053
+    second: Octo_Arcade_Poses_34
+  - first:
+      213: -4780393024063816090
+    second: Octo_Arcade_Poses_35
+  - first:
+      213: 8396706815918991534
+    second: Octo_Arcade_Poses_36
+  - first:
+      213: -3628389844611637275
+    second: Octo_Arcade_Poses_37
+  - first:
+      213: 3908543361132034405
+    second: Octo_Arcade_Poses_38
+  - first:
+      213: 8019410227036045799
+    second: Octo_Arcade_Poses_39
+  - first:
+      213: 5137688470978837735
+    second: Octo_Arcade_Poses_40
+  - first:
+      213: -313088112450971449
+    second: Octo_Arcade_Poses_41
+  - first:
+      213: -2445214807775739170
+    second: Octo_Arcade_Poses_42
+  - first:
+      213: -6382062259589817098
+    second: Octo_Arcade_Poses_43
+  - first:
+      213: -1889292781725774710
+    second: Octo_Arcade_Poses_44
+  - first:
+      213: -5355417036778924440
+    second: Octo_Arcade_Poses_45
+  - first:
+      213: 7861651413604430930
+    second: Octo_Arcade_Poses_46
+  - first:
+      213: 5106175948144293897
+    second: Octo_Arcade_Poses_47
+  - first:
+      213: 5484722531336846029
+    second: Octo_Arcade_Poses_48
+  - first:
+      213: -5540970856911223716
+    second: Octo_Arcade_Poses_49
+  - first:
+      213: -6236745752697338912
+    second: Octo_Arcade_Poses_50
+  - first:
+      213: -1883239276774452428
+    second: Octo_Arcade_Poses_51
+  - first:
+      213: -6579821970693644639
+    second: Octo_Arcade_Poses_52
+  - first:
+      213: 7973843591495209015
+    second: Octo_Arcade_Poses_53
+  - first:
+      213: -661937297516634607
+    second: Octo_Arcade_Poses_54
+  - first:
+      213: 7596738171830914867
+    second: Octo_Arcade_Poses_55
+  - first:
+      213: 1594925426571048222
+    second: Octo_Arcade_Poses_56
+  - first:
+      213: 8552395405303878328
+    second: Octo_Arcade_Poses_57
+  - first:
+      213: -3670010288446317247
+    second: Octo_Arcade_Poses_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Idle
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.46, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe79f912e528f4ebaaa418760dff817d
+      internalID: 1655728647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grip
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.35, y: 0.46}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff94050e2249423bae1932ebc5529e6
+      internalID: 376909215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flight
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.55, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2000781d52034448a4dee0b5ba2d30d
+      internalID: 1284246275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Launch
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.48, y: 0.54}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea31620b21e004aea9b37a7fe7ecff04
+      internalID: -2081692952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Land
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.48, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5409167fe89b47159d9f4778d49a5f8
+      internalID: 653047256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cheer
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.48, y: 0.56}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f507ce1b91a430a9a4bf96594d82fa
+      internalID: -1352091856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2e7347460927a45568f75021c84be005
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cheer: -1352091856
+      Flight: 1284246275
+      Grip: 376909215
+      Idle: 1655728647
+      Land: 653047256
+      Launch: -2081692952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

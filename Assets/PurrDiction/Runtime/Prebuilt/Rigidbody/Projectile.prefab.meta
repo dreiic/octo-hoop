@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 214baaa516cac5d40b514d7aea4005b6
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Prebuilt/Rigidbody/Projectile.prefab
+  uploadId: 1070774

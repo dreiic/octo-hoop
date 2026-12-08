@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 57022bde10994ba189e3c66a2acf6b5a
+timeCreated: 1771968079
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/UnityPhysics/ProjectileState3D.cs
+  uploadId: 1070774

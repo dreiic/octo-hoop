@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 25103
+  stage: 13
+  generatorVersion: 3
+  title: Under the Shelf
+  hint: Stay low beneath the tray
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 11.584969
+    height: 12.5
+  cameraStart: 0
+  cameraEnd: 0.4849689
+  goalWidth: 2.6843758
+  motif: 7
+  requireSpoon: 0
+  requireRebound: 0
+  requireAir: 0
+  placements:
+  - kind: 0
+    point: {x: -1.019194, y: 1.1019531}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 8
+    point: {x: 3.2849689, y: -4.495032}
+    scale: {x: 0.95870566, y: 1}
+    id: water-goal
+  - kind: 6
+    point: {x: 3.2849689, y: -5.0950317}
+    scale: {x: 1.3901232, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 7
+    point: {x: 1.2913032, y: -1.4534534}
+    scale: {x: 0.8, y: 1}
+    id: low-passage
+  - kind: 9
+    point: {x: -2.0996559, y: -2.6484134}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: -0.48043996, y: -2.7635863}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 0.8572853, y: -2.644821}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 3.2849689, y: -4.495032}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.5191941
+      y: -3.9980469
+      width: 5.992373
+      height: 4.2
+    requiredWindow: 0.30382344
+  validation:
+    accepted: 1
+    reason: Complete LowPassage route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: 93400ADB
+    generatorVersion: 3
+    holdTicks: 2e000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.53999996
+    simulatedRoutes: 21
+    collected: 3
+    maximumRopeError: 0.00000047683716
+    trace:
+    - {x: -3.0576491, y: -2.1990001}
+    - {x: -2.9713476, y: -2.2123368}
+    - {x: -2.883009, y: -2.2433589}
+    - {x: -2.7927854, y: -2.2919126}
+    - {x: -2.7008553, y: -2.3578393}
+    - {x: -2.6073864, y: -2.4409955}
+    - {x: -2.4988186, y: -2.509606}
+    - {x: -2.3736298, y: -2.5583954}
+    - {x: -2.2403622, y: -2.6049857}
+    - {x: -2.0996559, y: -2.6484134}
+    - {x: -1.9522442, y: -2.6877787}
+    - {x: -1.7989492, y: -2.7222633}
+    - {x: -1.6406758, y: -2.7511508}
+    - {x: -1.4784011, y: -2.7738407}
+    - {x: -1.3131623, y: -2.789863}
+    - {x: -1.1460422, y: -2.7988875}
+    - {x: -0.97815174, y: -2.8007336}
+    - {x: -0.81058097, y: -2.7953703}
+    - {x: -0.644348, y: -2.7829072}
+    - {x: -0.48043996, y: -2.7635863}
+    - {x: -0.31980348, y: -2.7377734}
+    - {x: -0.1633293, y: -2.7059522}
+    - {x: -0.011839599, y: -2.668708}
+    - {x: 0.13392219, y: -2.626716}
+    - {x: 0.27859482, y: -2.5973754}
+    - {x: 0.42326745, y: -2.5845156}
+    - {x: 0.56794006, y: -2.5881364}
+    - {x: 0.7126127, y: -2.6082382}
+    - {x: 0.8572853, y: -2.644821}
+    - {x: 1.0019579, y: -2.6978843}
+    - {x: 1.1466305, y: -2.7674284}
+    - {x: 1.2913032, y: -2.8534534}
+    - {x: 1.4359758, y: -2.9559593}
+    - {x: 1.5806484, y: -3.074946}
+    - {x: 1.725321, y: -3.2104132}
+    - {x: 1.8699937, y: -3.3623614}
+    - {x: 2.0146663, y: -3.5307906}
+    - {x: 2.1593387, y: -3.7157004}
+    - {x: 2.304011, y: -3.917091}

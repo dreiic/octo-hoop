@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: fef21d32b239cc5448b10bcece59d28a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/SoftFloat/Vectors/SVec4.cs
+  uploadId: 1070774

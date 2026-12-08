@@ -1,0 +1,199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: Segment055
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 659596
+  stage: 15
+  generatorVersion: 3
+  title: Swinging Ladle
+  hint: Release, then hold to catch the next ring
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 17.09882
+    height: 12.5
+  cameraStart: 0
+  cameraEnd: 5.9988184
+  goalWidth: 2.156
+  motif: 4
+  requireSpoon: 0
+  requireRebound: 0
+  requireAir: 0
+  placements:
+  - kind: 0
+    point: {x: -0.94543874, y: 1.1255254}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 0
+    point: {x: 2.0694304, y: 1.2287974}
+    scale: {x: 1, y: 1}
+    id: hook-1
+  - kind: 1
+    point: {x: 5.0369387, y: 0.6546686}
+    scale: {x: 1, y: 1}
+    id: hook-2
+  - kind: 8
+    point: {x: 8.798819, y: -4.4927344}
+    scale: {x: 0.77, y: 1}
+    id: water-goal
+  - kind: 6
+    point: {x: 8.798819, y: -5.0927343}
+    scale: {x: 1.1165, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 5
+    point: {x: 7.5066867, y: -2.236837}
+    scale: {x: 1, y: 1}
+    id: open-passage
+  - kind: 9
+    point: {x: -0.46779022, y: -2.8080611}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: 3.3699903, y: -3.1010928}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 6.7813616, y: -2.517061}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 2.0694304, y: 1.2287974}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.4454389
+      y: -3.9744744
+      width: 6.014869
+      height: 4.2
+    requiredWindow: 0.22500001
+  - hookIndex: 1
+    entry: {x: -0.030569553, y: -1.9712026}
+    exitTarget: {x: 5.0369387, y: 0.6546686}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -0.43056965
+      y: -3.8712025
+      width: 5.9675083
+      height: 4.2
+    requiredWindow: 0.22500001
+  - hookIndex: 2
+    entry: {x: 2.9369388, y: -2.5453315}
+    exitTarget: {x: 8.798819, y: -4.4927344}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: 2.5369387
+      y: -4.445331
+      width: 5.898406
+      height: 4.2
+    requiredWindow: 0.22500001
+  validation:
+    accepted: 1
+    reason: Complete MovingHook route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: 22CE8DA5
+    generatorVersion: 3
+    holdTicks: 260000002200000022000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.34
+    simulatedRoutes: 59
+    collected: 3
+    maximumRopeError: 0.00000047683716
+    trace:
+    - {x: -3.0583014, y: -2.1990001}
+    - {x: -2.9732962, y: -2.2123144}
+    - {x: -2.8862572, y: -2.2434063}
+    - {x: -2.797295, y: -2.2920873}
+    - {x: -2.7065804, y: -2.3581991}
+    - {x: -2.6142828, y: -2.4415927}
+    - {x: -2.5086532, y: -2.5155752}
+    - {x: -2.3841755, y: -2.5665321}
+    - {x: -2.2513063, y: -2.6155922}
+    - {x: -2.1106513, y: -2.6617603}
+    - {x: -1.9629093, y: -2.7040968}
+    - {x: -1.8088717, y: -2.741739}
+    - {x: -1.649416, y: -2.773919}
+    - {x: -1.4854972, y: -2.7999797}
+    - {x: -1.3181365, y: -2.819389}
+    - {x: -1.148407, y: -2.8317533}
+    - {x: -0.97741795, y: -2.8368263}
+    - {x: -0.80628943, y: -2.8345113}
+    - {x: -0.6360764, y: -2.8248603}
+    - {x: -0.46779022, y: -2.8080611}
+    - {x: -0.29989335, y: -2.8036525}
+    - {x: -0.13199648, y: -2.8157246}
+    - {x: 0.03590037, y: -2.8442774}
+    - {x: 0.20379722, y: -2.889311}
+    - {x: 0.37231794, y: -2.9511037}
+    - {x: 0.54270464, y: -3.0266125}
+    - {x: 0.7247422, y: -3.0875924}
+    - {x: 0.91434926, y: -3.1421516}
+    - {x: 1.110569, y: -3.1893463}
+    - {x: 1.312348, y: -3.228358}
+    - {x: 1.5185492, y: -3.2585108}
+    - {x: 1.7279676, y: -3.2792852}
+    - {x: 1.9393485, y: -3.2903266}
+    - {x: 2.1514068, y: -3.2914553}
+    - {x: 2.3628724, y: -3.2826653}
+    - {x: 2.5725176, y: -3.26412}
+    - {x: 2.7791517, y: -3.236144}
+    - {x: 2.9816368, y: -3.199214}
+    - {x: 3.178908, y: -3.1539488}
+    - {x: 3.3699903, y: -3.1010928}
+    - {x: 3.5540094, y: -3.041499}
+    - {x: 3.7325907, y: -2.982485}
+    - {x: 3.9115171, y: -2.9408817}
+    - {x: 4.0904436, y: -2.9157593}
+    - {x: 4.26937, y: -2.9071178}
+    - {x: 4.448382, y: -2.9149709}
+    - {x: 4.6287374, y: -2.9306839}
+    - {x: 4.811667, y: -2.9394784}
+    - {x: 4.9958277, y: -2.9435577}
+    - {x: 5.180093, y: -2.940811}
+    - {x: 5.3631296, y: -2.928981}
+    - {x: 5.543524, y: -2.9072847}
+    - {x: 5.7200613, y: -2.8766944}
+    - {x: 5.8918247, y: -2.8389487}
+    - {x: 6.05805, y: -2.795483}
+    - {x: 6.2179914, y: -2.7471402}
+    - {x: 6.3709183, y: -2.694488}
+    - {x: 6.5161705, y: -2.638124}
+    - {x: 6.6531563, y: -2.5787244}
+    - {x: 6.7813616, y: -2.517061}
+    - {x: 6.900549, y: -2.4543343}
+    - {x: 7.010676, y: -2.3919063}
+    - {x: 7.1114, y: -2.3303816}
+    - {x: 7.210222, y: -2.2822742}
+    - {x: 7.3090434, y: -2.2506478}
+    - {x: 7.407865, y: -2.235502}
+    - {x: 7.5066867, y: -2.236837}
+    - {x: 7.6055083, y: -2.2546527}
+    - {x: 7.70433, y: -2.2889495}
+    - {x: 7.8031516, y: -2.339727}
+    - {x: 7.9019732, y: -2.406985}
+    - {x: 8.000795, y: -2.490724}
+    - {x: 8.099617, y: -2.590944}
+    - {x: 8.198439, y: -2.7076447}
+    - {x: 8.29726, y: -2.840826}
+    - {x: 8.396082, y: -2.9904883}
+    - {x: 8.494904, y: -3.1566315}
+    - {x: 8.593725, y: -3.3392553}
+    - {x: 8.692547, y: -3.5383599}
+    - {x: 8.7913685, y: -3.7539454}
+    - {x: 8.89019, y: -3.9860115}

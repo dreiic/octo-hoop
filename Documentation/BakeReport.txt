@@ -1,0 +1,71 @@
+Chapter 1 (Kitchen)
+Level 1 First Flight: seed=1931 motif=Swing d=0.05 hooks=1 window=0.46 routes=16
+Level 2 A Little Further: seed=3862 motif=Swing d=0.05 hooks=1 window=0.5 routes=19
+Level 3 Catch the Rhythm: seed=5793 motif=Transfer d=0.06 hooks=2 window=0.54 routes=42
+Level 4 Easy Does It: seed=7724 motif=Swing d=0.00 hooks=1 window=0.54 routes=20
+Level 5 Spoon Spring: seed=9655 motif=Spoon d=0.10 hooks=1 window=0.34 routes=31
+Level 6 Kitchen Catapult: seed=11586 motif=Spoon d=0.13 hooks=2 window=0.3 routes=131
+Level 7 Soft Landing: seed=13517 motif=Rebound d=0.16 hooks=1 window=0.7 routes=26
+Level 8 Tea Break: seed=15448 motif=Rebound d=0.04 hooks=1 window=0.7 routes=26
+Level 9 Swinging Ladle: seed=17379 motif=MovingHook d=0.22 hooks=1 window=0.54 routes=20
+Level 10 Moving Target: seed=19310 motif=MovingHook d=0.26 hooks=2 window=0.38 routes=35
+Level 11 Flip the Spoon: seed=21241 motif=Spoon d=0.29 hooks=2 window=0.38 routes=233
+Level 12 Breather: seed=23172 motif=Swing d=0.18 hooks=1 window=0.46 routes=16
+Level 13 Under the Shelf: seed=25103 motif=LowPassage d=0.36 hooks=1 window=0.54 routes=21
+Level 14 Low Road: seed=27034 motif=LowPassage d=0.39 hooks=3 window=0.26 routes=57
+Level 15 Open Sesame: seed=28965 motif=Gate d=0.42 hooks=1 window=0.54 routes=21
+Level 16 Coast Along: seed=30896 motif=Gate d=0.30 hooks=1 window=0.54 routes=21
+Level 17 Rising Air: seed=32827 motif=Updraft d=0.47 hooks=1 window=0.5 routes=35
+Level 18 Airlock: seed=34758 motif=Updraft d=0.49 hooks=3 window=0.38 routes=109
+Level 19 Switch and Swing: seed=36689 motif=Gate d=0.50 hooks=3 window=0.34 routes=476
+Level 20 Kitchen Finale: seed=38620 motif=Finale d=0.50 hooks=3 window=0.42 routes=226
+20 physically validated levels baked for Kitchen.
+
+Chapter 2 (Pantry)
+Level 1 Duck Under: seed=44940 motif=LowPassage d=0.21 hooks=2 window=0.46 routes=40
+Level 2 Breeze Rider: seed=89880 motif=Updraft d=0.22 hooks=2 window=0.38 routes=152
+Level 3 Ladle Relay: seed=134820 motif=MovingHook d=0.23 hooks=2 window=0.34 routes=35
+Level 4 Lazy Swing: seed=179760 motif=Updraft d=0.09 hooks=1 window=0.46 routes=20
+Level 5 Limbo Tray: seed=224700 motif=LowPassage d=0.27 hooks=2 window=0.5 routes=40
+Level 6 Amber Light: seed=269640 motif=Gate d=0.29 hooks=2 window=0.42 routes=66
+Level 7 Catch the Ladle: seed=314580 motif=MovingHook d=0.32 hooks=2 window=0.46 routes=38
+Level 8 Sunny Spot: seed=359520 motif=Swing d=0.20 hooks=1 window=0.46 routes=16
+Level 9 Spoon Launch: seed=404460 motif=Spoon d=0.39 hooks=3 window=0.3 routes=260
+Level 10 Fan Club: seed=449400 motif=Updraft d=0.42 hooks=3 window=0.46 routes=528
+Level 11 Bounce Back: seed=494707 motif=Rebound d=0.46 hooks=3 window=0.42 routes=181
+Level 12 Quiet Corner: seed=539280 motif=Swing d=0.34 hooks=1 window=0.58 routes=33
+Level 13 Moving Marathon: seed=584587 motif=MovingHook d=0.53 hooks=3 window=0.38 routes=61
+Level 14 Ladle Lagoon: seed=629160 motif=MovingHook d=0.56 hooks=3 window=0.38 routes=115
+Level 15 Warm Current: seed=674100 motif=Gate d=0.59 hooks=3 window=0.34 routes=556
+Level 16 Slow Sunday: seed=719040 motif=Rebound d=0.46 hooks=2 window=0.34 routes=149
+Level 17 Lift Off: seed=765448 motif=Updraft d=0.63 hooks=3 window=0.3 routes=128
+Level 18 Mind the Tray: seed=809287 motif=LowPassage d=0.65 hooks=4 window=0.42 routes=225
+Level 19 rejected after 8 candidates: Fragile release/catch window: 0. Edit that stage's pattern asset (e.g. fewer hooks or a smaller minimum window) and bake again.
+
+Chapter 2 (Pantry)
+Level 1 Duck Under: kept (already validated)
+Level 2 Breeze Rider: kept (already validated)
+Level 3 Ladle Relay: kept (already validated)
+Level 4 Lazy Swing: kept (already validated)
+Level 5 Limbo Tray: kept (already validated)
+Level 6 Amber Light: kept (already validated)
+Level 7 Catch the Ladle: kept (already validated)
+Level 8 Sunny Spot: kept (already validated)
+Level 9 Spoon Launch: kept (already validated)
+Level 10 Fan Club: kept (already validated)
+Level 11 Bounce Back: kept (already validated)
+Level 12 Quiet Corner: kept (already validated)
+Level 13 Moving Marathon: kept (already validated)
+Level 14 Ladle Lagoon: kept (already validated)
+Level 15 Warm Current: kept (already validated)
+Level 16 Slow Sunday: kept (already validated)
+Level 17 Lift Off: kept (already validated)
+Level 18 Mind the Tray: kept (already validated)
+Level 19: no fair candidate (Fragile release/catch window: 0), retrying with 3 hooks
+Level 19 Press to Pass: seed=854227 motif=Gate d=0.66 hooks=3 window=0.34 routes=59
+Level 20: no fair candidate (Fragile release/catch window: 0), retrying with 3 hooks
+Level 20: no fair candidate (Fragile release/catch window: 0), retrying with 2 hooks
+Level 20 Pantry Finale: seed=898800 motif=Finale d=0.66 hooks=2 window=0.38 routes=319
+20 physically validated levels baked for Pantry.
+
+PREVIEWS RENDERED

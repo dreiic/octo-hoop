@@ -1,0 +1,1614 @@
+fileFormatVersion: 2
+guid: 8a672cdbafa9045e6b8975424223839f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4523477199612961917
+    second: Octo_Hero_0
+  - first:
+      213: 215314088370765048
+    second: Octo_Hero_1
+  - first:
+      213: 8731168428598457621
+    second: Octo_Hero_2
+  - first:
+      213: -8163852089172023013
+    second: Octo_Hero_3
+  - first:
+      213: -2910625374073040550
+    second: Octo_Hero_4
+  - first:
+      213: 5708416925004562339
+    second: Octo_Hero_5
+  - first:
+      213: -5276415765256522937
+    second: Octo_Hero_6
+  - first:
+      213: -31014829602732362
+    second: Octo_Hero_7
+  - first:
+      213: 5607074907464854136
+    second: Octo_Hero_8
+  - first:
+      213: -4659438310283023660
+    second: Octo_Hero_9
+  - first:
+      213: -8483332277204236203
+    second: Octo_Hero_10
+  - first:
+      213: 5385375383980152926
+    second: Octo_Hero_11
+  - first:
+      213: 4718492223014722383
+    second: Octo_Hero_12
+  - first:
+      213: -8957811364806404789
+    second: Octo_Hero_13
+  - first:
+      213: 7727950811495158876
+    second: Octo_Hero_14
+  - first:
+      213: -8533838702564684014
+    second: Octo_Hero_15
+  - first:
+      213: 1972603346379396928
+    second: Octo_Hero_16
+  - first:
+      213: -3658097475704542256
+    second: Octo_Hero_17
+  - first:
+      213: 959831002804787990
+    second: Octo_Hero_18
+  - first:
+      213: -3870519359796992656
+    second: Octo_Hero_19
+  - first:
+      213: 1582813958928525243
+    second: Octo_Hero_20
+  - first:
+      213: -471698913209690170
+    second: Octo_Hero_21
+  - first:
+      213: -2052738467594585386
+    second: Octo_Hero_22
+  - first:
+      213: 1350577299427888268
+    second: Octo_Hero_23
+  - first:
+      213: -4725932569998889650
+    second: Octo_Hero_24
+  - first:
+      213: 1799064443876243561
+    second: Octo_Hero_25
+  - first:
+      213: -3853365551938083409
+    second: Octo_Hero_26
+  - first:
+      213: -209524410431308672
+    second: Octo_Hero_27
+  - first:
+      213: 2062445604705994682
+    second: Octo_Hero_28
+  - first:
+      213: -6406104802304196965
+    second: Octo_Hero_29
+  - first:
+      213: -7130653506261136859
+    second: Octo_Hero_30
+  - first:
+      213: 828987172854154764
+    second: Octo_Hero_31
+  - first:
+      213: 6425403218990777711
+    second: Octo_Hero_32
+  - first:
+      213: 6607793446042644836
+    second: Octo_Hero_33
+  - first:
+      213: -325995642868025478
+    second: Octo_Hero_34
+  - first:
+      213: 3055933309100010951
+    second: Octo_Hero_35
+  - first:
+      213: -6902216876610338590
+    second: Octo_Hero_36
+  - first:
+      213: -7274545974987958146
+    second: Octo_Hero_37
+  - first:
+      213: -8067566117742663764
+    second: Octo_Hero_38
+  - first:
+      213: 1549899582694601182
+    second: Octo_Hero_39
+  - first:
+      213: -1226765575298315739
+    second: Octo_Hero_40
+  - first:
+      213: -8717580130110946510
+    second: Octo_Hero_41
+  - first:
+      213: -3656896266427003561
+    second: Octo_Hero_42
+  - first:
+      213: -8016478112265276763
+    second: Octo_Hero_43
+  - first:
+      213: -1583838981192719864
+    second: Octo_Hero_44
+  - first:
+      213: -2636552341218771239
+    second: Octo_Hero_45
+  - first:
+      213: 2511233217643399715
+    second: Octo_Hero_46
+  - first:
+      213: -3386979029805361233
+    second: Octo_Hero_47
+  - first:
+      213: -6707211860146786203
+    second: Octo_Hero_48
+  - first:
+      213: -3072937463042246803
+    second: Octo_Hero_49
+  - first:
+      213: -4191737180365472337
+    second: Octo_Hero_50
+  - first:
+      213: 3833138939157185205
+    second: Octo_Hero_51
+  - first:
+      213: -7188551003160444982
+    second: Octo_Hero_52
+  - first:
+      213: -8989526652023322584
+    second: Octo_Hero_53
+  - first:
+      213: 1466381348856483613
+    second: Octo_Hero_54
+  - first:
+      213: -8697364055208086597
+    second: Octo_Hero_55
+  - first:
+      213: 1105257988568284469
+    second: Octo_Hero_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Octo_Hero_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 933
+        width: 90
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b9d7f04716931c0800000000000000
+      internalID: -4523477199612961917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1225
+        height: 1188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcf978c503fcf200800000000000000
+      internalID: 215314088370765048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_2
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1167
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51577b41d675b2970800000000000000
+      internalID: 8731168428598457621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_3
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1173
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19221267cb24be80800000000000000
+      internalID: -8163852089172023013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 1118
+        width: 100
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a515328b4a16b97d0800000000000000
+      internalID: -2910625374073040550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_5
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 799
+        width: 160
+        height: 401
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af79b4e2fe583f40800000000000000
+      internalID: 5708416925004562339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_6
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1124
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7433d9031d766c6b0800000000000000
+      internalID: -5276415765256522937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_7
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1142
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b682c24d20d19ff0800000000000000
+      internalID: -31014829602732362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_8
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1134
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ae278bbe450dd40800000000000000
+      internalID: 5607074907464854136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_9
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1132
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daebb62b89565fb0800000000000000
+      internalID: -4659438310283023660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_10
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1123
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558c2a19d36254a80800000000000000
+      internalID: -8483332277204236203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_11
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1114
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e581548f062bcba40800000000000000
+      internalID: 5385375383980152926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_12
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1100
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b5c3c5da37b7140800000000000000
+      internalID: 4718492223014722383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_13
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1066
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45d1c336067fa380800000000000000
+      internalID: -8957811364806404789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1072
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c545cd091523f3b60800000000000000
+      internalID: 7727950811495158876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_15
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1078
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fc62b0ae6b19980800000000000000
+      internalID: -8533838702564684014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_16
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1068
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047d0bfca48106b10800000000000000
+      internalID: 1972603346379396928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_17
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 931
+        width: 69
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dba0ee2ab3db3dc0800000000000000
+      internalID: -3658097475704542256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_18
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 881
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b169e2631025d00800000000000000
+      internalID: 959831002804787990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_19
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 879
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075270f2627294ac0800000000000000
+      internalID: -3870519359796992656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_20
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 791
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7e677d8e847f510800000000000000
+      internalID: 1582813958928525243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_21
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 610
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7d23d66503479f0800000000000000
+      internalID: -471698913209690170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_22
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 505
+        width: 84
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dabe365d353383e0800000000000000
+      internalID: -2052738467594585386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_23
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 564
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c0b1ee5e63eb210800000000000000
+      internalID: 1350577299427888268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_24
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 563
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d64ccdd5d1a6eb0800000000000000
+      internalID: -4725932569998889650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_25
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 556
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9687741749f87f810800000000000000
+      internalID: 1799064443876243561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_26
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 530
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5e00f4278168ac0800000000000000
+      internalID: -3853365551938083409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_27
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 487
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cf778a8ae971df0800000000000000
+      internalID: -209524410431308672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_28
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 469
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab70115a9574f9c10800000000000000
+      internalID: 2062445604705994682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_29
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 467
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9efbb09f91f817a0800000000000000
+      internalID: -6406104802304196965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 369
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a49e67a64da0d90800000000000000
+      internalID: -7130653506261136859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_31
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 374
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06c3590177218b00800000000000000
+      internalID: 828987172854154764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_32
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 375
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65c8963f2e9b2950800000000000000
+      internalID: 6425403218990777711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_33
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 282
+        width: 33
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461b68c212993bb50800000000000000
+      internalID: 6607793446042644836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_34
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 312
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77b684a0b4d97bf0800000000000000
+      internalID: -325995642868025478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_35
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 343
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cda032572bd86a20800000000000000
+      internalID: 3055933309100010951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e04feaf1566630a0800000000000000
+      internalID: -6902216876610338590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_37
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 305
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78589a5afe9b0b90800000000000000
+      internalID: -7274545974987958146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_38
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 250
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7a8f51c5f3a0090800000000000000
+      internalID: -8067566117742663764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_39
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 252
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1b9007579528510800000000000000
+      internalID: 1549899582694601182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_40
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 239
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a8aad7537a9fee0800000000000000
+      internalID: -1226765575298315739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_41
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 158
+        width: 57
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233cbb33f0fe40780800000000000000
+      internalID: -8717580130110946510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_42
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 186
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d8a238838104dc0800000000000000
+      internalID: -3656896266427003561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_43
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 167
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2fbb841afbfb090800000000000000
+      internalID: -8016478112265276763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_44
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 168
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802679096d2150ae0800000000000000
+      internalID: -1583838981192719864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_45
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 77
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de3eed5d95196bd0800000000000000
+      internalID: -2636552341218771239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_46
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 132
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32acbcd6e41b9d220800000000000000
+      internalID: 2511233217643399715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_47
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 150
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa711c274880ff0d0800000000000000
+      internalID: -3386979029805361233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_48
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 128
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560f9aa79523be2a0800000000000000
+      internalID: -6707211860146786203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_49
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 133
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67706298abba55d0800000000000000
+      internalID: -3072937463042246803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_50
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 119
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadb4844e35f3d5c0800000000000000
+      internalID: -4191737180365472337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_51
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 81
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b28e2b6e8b023530800000000000000
+      internalID: 3833138939157185205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_52
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 77
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acff7def2f22d3c90800000000000000
+      internalID: -7188551003160444982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_53
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 87
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8284e377329ce3380800000000000000
+      internalID: -8989526652023322584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_54
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 89
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f49db4112a95410800000000000000
+      internalID: 1466381348856483613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_55
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3321fe871cc4780800000000000000
+      internalID: -8697364055208086597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Octo_Hero_56
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 31
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d76c1e84aa65f00800000000000000
+      internalID: 1105257988568284469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Octo_Hero_0: -4523477199612961917
+      Octo_Hero_1: 215314088370765048
+      Octo_Hero_10: -8483332277204236203
+      Octo_Hero_11: 5385375383980152926
+      Octo_Hero_12: 4718492223014722383
+      Octo_Hero_13: -8957811364806404789
+      Octo_Hero_14: 7727950811495158876
+      Octo_Hero_15: -8533838702564684014
+      Octo_Hero_16: 1972603346379396928
+      Octo_Hero_17: -3658097475704542256
+      Octo_Hero_18: 959831002804787990
+      Octo_Hero_19: -3870519359796992656
+      Octo_Hero_2: 8731168428598457621
+      Octo_Hero_20: 1582813958928525243
+      Octo_Hero_21: -471698913209690170
+      Octo_Hero_22: -2052738467594585386
+      Octo_Hero_23: 1350577299427888268
+      Octo_Hero_24: -4725932569998889650
+      Octo_Hero_25: 1799064443876243561
+      Octo_Hero_26: -3853365551938083409
+      Octo_Hero_27: -209524410431308672
+      Octo_Hero_28: 2062445604705994682
+      Octo_Hero_29: -6406104802304196965
+      Octo_Hero_3: -8163852089172023013
+      Octo_Hero_30: -7130653506261136859
+      Octo_Hero_31: 828987172854154764
+      Octo_Hero_32: 6425403218990777711
+      Octo_Hero_33: 6607793446042644836
+      Octo_Hero_34: -325995642868025478
+      Octo_Hero_35: 3055933309100010951
+      Octo_Hero_36: -6902216876610338590
+      Octo_Hero_37: -7274545974987958146
+      Octo_Hero_38: -8067566117742663764
+      Octo_Hero_39: 1549899582694601182
+      Octo_Hero_4: -2910625374073040550
+      Octo_Hero_40: -1226765575298315739
+      Octo_Hero_41: -8717580130110946510
+      Octo_Hero_42: -3656896266427003561
+      Octo_Hero_43: -8016478112265276763
+      Octo_Hero_44: -1583838981192719864
+      Octo_Hero_45: -2636552341218771239
+      Octo_Hero_46: 2511233217643399715
+      Octo_Hero_47: -3386979029805361233
+      Octo_Hero_48: -6707211860146786203
+      Octo_Hero_49: -3072937463042246803
+      Octo_Hero_5: 5708416925004562339
+      Octo_Hero_50: -4191737180365472337
+      Octo_Hero_51: 3833138939157185205
+      Octo_Hero_52: -7188551003160444982
+      Octo_Hero_53: -8989526652023322584
+      Octo_Hero_54: 1466381348856483613
+      Octo_Hero_55: -8697364055208086597
+      Octo_Hero_56: 1105257988568284469
+      Octo_Hero_6: -5276415765256522937
+      Octo_Hero_7: -31014829602732362
+      Octo_Hero_8: 5607074907464854136
+      Octo_Hero_9: -4659438310283023660
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

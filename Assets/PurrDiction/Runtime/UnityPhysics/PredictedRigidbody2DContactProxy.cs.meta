@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: a56bf1333578bf6584fd63572bf18335
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/UnityPhysics/PredictedRigidbody2DContactProxy.cs
+  uploadId: 1070774

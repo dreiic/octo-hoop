@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: e722c4599af24bfc97eae613435217c7
+timeCreated: 1761218407
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/DeterministicIdentity.cs
+  uploadId: 1070774

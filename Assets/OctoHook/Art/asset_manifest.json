@@ -1,0 +1,156 @@
+{
+  "game": "Octo Hook",
+  "prepared_date": "2026-12-07",
+  "status": "starter art and implementation brief; Unity scene and playtests to be created by the receiving assistant",
+  "asset_root": "Assets/OctoHook",
+  "assets": [
+    {
+      "path": "Art/Characters/Octo_Hero.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "61e3aed2b7c886505da0cd840293187e88a8eb502f5dfeb9b923a602ceba73bc",
+      "runtime": true
+    },
+    {
+      "path": "Art/Props/Kitchen_Props_Sheet.png",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "sha256": "c742b3ac0a0bcbb721d4ee01575c73b7a1924907c7a059985e77bd8961726af2",
+      "runtime": true
+    },
+    {
+      "path": "Art/Backgrounds/Kitchen_Background.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "sha256": "fa3e4df600e9506229a2ab81dc81f94c7c4074d4daa713345f4031d31d262242",
+      "runtime": true
+    },
+    {
+      "path": "Art/References/Gameplay_Concept_PLIP.png",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "sha256": "16215994d634c0e3499f29327644a48581361595865a263955996a0f93bddb03",
+      "runtime": false
+    }
+  ],
+  "props_sheet": {
+    "path": "Art/Props/Kitchen_Props_Sheet.png",
+    "coordinate_origin": "bottom-left",
+    "rows": 3,
+    "columns": 3,
+    "cell_size": [
+      418,
+      418
+    ],
+    "sprites": [
+      {
+        "name": "Ladle",
+        "x": 0,
+        "y": 836,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "WoodenSpoon",
+        "x": 418,
+        "y": 836,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "CorkFulcrum",
+        "x": 836,
+        "y": 836,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "EmptyGlass",
+        "x": 0,
+        "y": 418,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "KitchenPlatform",
+        "x": 418,
+        "y": 418,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "WaterDrop",
+        "x": 836,
+        "y": 418,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "WallHook",
+        "x": 0,
+        "y": 0,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "SoapBottle",
+        "x": 418,
+        "y": 0,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "name": "PottedPlant",
+        "x": 836,
+        "y": 0,
+        "width": 418,
+        "height": 418,
+        "pivot_initial": [
+          0.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "new_runtime_pngs": "Generated for this project with an image generation tool, guided by the earlier concept screenshot.",
+    "reference": "Earlier generated PLIP concept. Old branding is illustrative only; title is now Octo Hook.",
+    "validation": "PNG integrity, actual dimensions and alpha inspected; no Unity import, rigging, collision authoring or device playtest performed in this workspace."
+  }
+}

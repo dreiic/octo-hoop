@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: d7ce2e9d4c4e6be45bb111552bf9548a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Hierarchy/PredictedNetworkMirror.cs
+  uploadId: 1070774

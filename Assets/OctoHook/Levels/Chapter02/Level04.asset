@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: Level04
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 179760
+  stage: 4
+  generatorVersion: 3
+  title: Lazy Swing
+  hint: Take a breath and enjoy the swing
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 13.555636
+    height: 13
+  cameraStart: 0
+  cameraEnd: 2.4556358
+  goalWidth: 2.8935566
+  motif: 6
+  requireSpoon: 0
+  requireRebound: 0
+  requireAir: 1
+  placements:
+  - kind: 0
+    point: {x: -0.75574005, y: 1.1992093}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 6
+    point: {x: 5.2556357, y: -4.9628434}
+    scale: {x: 1.498449, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 4
+    point: {x: 1.5569987, y: -3.26858}
+    scale: {x: 0.85, y: 1}
+    id: rising-air
+  - kind: 8
+    point: {x: 5.2556357, y: -4.3628435}
+    scale: {x: 1.033413, y: 1}
+    id: water-goal
+  - kind: 9
+    point: {x: -1.6726665, y: -2.8268833}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: 0.4074029, y: -2.7791474}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 2.4888825, y: -2.7144272}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 5.2556357, y: -4.3628435}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.2557402
+      y: -3.9007907
+      width: 6.185617
+      height: 4.2
+    requiredWindow: 0.33050463
+  validation:
+    accepted: 1
+    reason: Complete Updraft route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: C8D6C5A8
+    generatorVersion: 3
+    holdTicks: 2e000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.45999998
+    simulatedRoutes: 20
+    collected: 3
+    maximumRopeError: 0.00000047683716
+    trace:
+    - {x: -3.0598238, y: -2.1990001}
+    - {x: -2.9778466, y: -2.212264}
+    - {x: -2.8938508, y: -2.2435148}
+    - {x: -2.8079224, y: -2.2924464}
+    - {x: -2.7201664, y: -2.3589332}
+    - {x: -2.6307278, y: -2.4428303}
+    - {x: -2.5320392, y: -2.5283823}
+    - {x: -2.4095378, y: -2.5843248}
+    - {x: -2.2779615, y: -2.6391525}
+    - {x: -2.1378272, y: -2.6918082}
+    - {x: -1.9897461, y: -2.7412739}
+    - {x: -1.8344259, y: -2.7865922}
+    - {x: -1.6726665, y: -2.8268833}
+    - {x: -1.5053552, y: -2.861364}
+    - {x: -1.3334576, y: -2.889362}
+    - {x: -1.1580067, y: -2.9103355}
+    - {x: -0.98008776, y: -2.9238775}
+    - {x: -0.80082333, y: -2.929731}
+    - {x: -0.6213501, y: -2.9277897}
+    - {x: -0.44274968, y: -2.9180973}
+    - {x: -0.2660587, y: -2.9008381}
+    - {x: -0.092280656, y: -2.8763275}
+    - {x: 0.07763081, y: -2.845005}
+    - {x: 0.24278638, y: -2.8074257}
+    - {x: 0.4074029, y: -2.7791474}
+    - {x: 0.57337946, y: -2.7543895}
+    - {x: 0.74071604, y: -2.7331526}
+    - {x: 0.9094126, y: -2.7154365}
+    - {x: 1.0794692, y: -2.701241}
+    - {x: 1.2508857, y: -2.6905665}
+    - {x: 1.4236624, y: -2.6834128}
+    - {x: 1.5977991, y: -2.6797798}
+    - {x: 1.7732956, y: -2.6796677}
+    - {x: 1.9501524, y: -2.6830764}
+    - {x: 2.1283689, y: -2.6900058}
+    - {x: 2.3079457, y: -2.7004561}
+    - {x: 2.4888825, y: -2.7144272}
+    - {x: 2.6711793, y: -2.731919}
+    - {x: 2.854836, y: -2.7529318}
+    - {x: 3.0395126, y: -2.7807052}
+    - {x: 3.2241893, y: -2.8249595}
+    - {x: 3.408866, y: -2.8856945}
+    - {x: 3.5935426, y: -2.9629104}
+    - {x: 3.7782192, y: -3.056607}
+    - {x: 3.9628959, y: -3.1667845}
+    - {x: 4.147573, y: -3.2934427}
+    - {x: 4.33225, y: -3.4365819}
+    - {x: 4.5169272, y: -3.5962017}
+    - {x: 4.7016044, y: -3.7723024}
+    - {x: 4.8862815, y: -3.9648838}

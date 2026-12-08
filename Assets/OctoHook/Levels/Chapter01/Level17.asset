@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdfd08d385824af084cc3b9b6daf407, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelDefinition
+  seed: 32827
+  stage: 17
+  generatorVersion: 3
+  title: Rising Air
+  hint: Release into the rising air
+  spawn: {x: -3.1, y: -2.2}
+  bounds:
+    serializedVersion: 2
+    x: -5.3
+    y: -7
+    width: 13.625083
+    height: 13
+  cameraStart: 0
+  cameraEnd: 2.5250833
+  goalWidth: 2.5996091
+  motif: 6
+  requireSpoon: 0
+  requireRebound: 0
+  requireAir: 1
+  placements:
+  - kind: 0
+    point: {x: -0.9424684, y: 1.248114}
+    scale: {x: 1, y: 1}
+    id: hook-0
+  - kind: 6
+    point: {x: 5.3250833, y: -5.099301}
+    scale: {x: 1.3462262, y: 1}
+    id: goal-platform
+  - kind: 6
+    point: {x: -4.2, y: -2.52}
+    scale: {x: 1, y: 1}
+    id: spawn-platform
+  - kind: 4
+    point: {x: 1.3708627, y: -3.1072726}
+    scale: {x: 0.85, y: 1}
+    id: rising-air
+  - kind: 8
+    point: {x: 5.3250833, y: -4.499301}
+    scale: {x: 0.9284318, y: 1}
+    id: water-goal
+  - kind: 9
+    point: {x: -1.6362863, y: -2.7597597}
+    scale: {x: 1, y: 1}
+    id: drop-0
+  - kind: 9
+    point: {x: 0.47470713, y: -2.593435}
+    scale: {x: 1, y: 1}
+    id: drop-1
+  - kind: 9
+    point: {x: 2.5784445, y: -2.478893}
+    scale: {x: 1, y: 1}
+    id: drop-2
+  route:
+  - hookIndex: 0
+    entry: {x: -3.1, y: -2.2}
+    exitTarget: {x: 5.3250833, y: -4.499301}
+    clearanceCorridor:
+      serializedVersion: 2
+      x: -3.4424684
+      y: -3.8518858
+      width: 5.985388
+      height: 4.2
+    requiredWindow: 0.29301137
+  validation:
+    accepted: 1
+    reason: Complete Updraft route; real prop interactions and all three drops verified
+    physicsHash: 3F15033F
+    layoutHash: 1BB1D12D
+    generatorVersion: 3
+    holdTicks: 2e000000i
+    catchDelayTicks: 7
+    minimumWindow: 0.5
+    simulatedRoutes: 35
+    collected: 3
+    maximumRopeError: 0.00000047683716
+    trace:
+    - {x: -3.0574844, y: -2.1990001}
+    - {x: -2.9708545, y: -2.2123346}
+    - {x: -2.8821898, y: -2.2433429}
+    - {x: -2.7916465, y: -2.291876}
+    - {x: -2.6994002, y: -2.3577802}
+    - {x: -2.605616, y: -2.440915}
+    - {x: -2.4971097, y: -2.5105457}
+    - {x: -2.3716853, y: -2.5600052}
+    - {x: -2.2381496, y: -2.6074848}
+    - {x: -2.097108, y: -2.652045}
+    - {x: -1.9492521, y: -2.692802}
+    - {x: -1.7953597, y: -2.7289467}
+    - {x: -1.6362863, y: -2.7597597}
+    - {x: -1.4729584, y: -2.7846284}
+    - {x: -1.3063629, y: -2.8030605}
+    - {x: -1.1375334, y: -2.8146906}
+    - {x: -0.96753585, y: -2.8192937}
+    - {x: -0.79744416, y: -2.8167846}
+    - {x: -0.6282655, y: -2.8072171}
+    - {x: -0.4609679, y: -2.7907708}
+    - {x: -0.2964876, y: -2.7677472}
+    - {x: -0.13571468, y: -2.7385614}
+    - {x: 0.020519963, y: -2.7037318}
+    - {x: 0.17145525, y: -2.6638687}
+    - {x: 0.3224012, y: -2.6268914}
+    - {x: 0.47470713, y: -2.593435}
+    - {x: 0.628373, y: -2.5634992}
+    - {x: 0.783399, y: -2.5370843}
+    - {x: 0.9397849, y: -2.5141902}
+    - {x: 1.0975307, y: -2.4948168}
+    - {x: 1.2566367, y: -2.4789643}
+    - {x: 1.4171027, y: -2.4666326}
+    - {x: 1.5789286, y: -2.4578216}
+    - {x: 1.7421145, y: -2.4525316}
+    - {x: 1.9066606, y: -2.4507623}
+    - {x: 2.0725665, y: -2.4525137}
+    - {x: 2.2398324, y: -2.457786}
+    - {x: 2.4084582, y: -2.4665792}
+    - {x: 2.5784445, y: -2.478893}
+    - {x: 2.7497907, y: -2.4947278}
+    - {x: 2.9214768, y: -2.5238032}
+    - {x: 3.093163, y: -2.5693595}
+    - {x: 3.2648492, y: -2.6313965}
+    - {x: 3.4365354, y: -2.7099144}
+    - {x: 3.6082215, y: -2.804913}
+    - {x: 3.7799077, y: -2.9163926}
+    - {x: 3.9515939, y: -3.0443528}
+    - {x: 4.12328, y: -3.188794}
+    - {x: 4.294966, y: -3.3497157}
+    - {x: 4.4666524, y: -3.5271184}
+    - {x: 4.6383386, y: -3.7210019}
+    - {x: 4.8100247, y: -3.9313662}

@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: b3651734b08d43c092b724c1194c4ee4
+timeCreated: 1756574453
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/UnityPhysics/IPredictedPhysicsCallbacks.cs
+  uploadId: 1070774

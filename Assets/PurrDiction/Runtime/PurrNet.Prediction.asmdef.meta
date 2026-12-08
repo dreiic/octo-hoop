@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4ecd904f72132b747bbe9d8dc699df89
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/PurrNet.Prediction.asmdef
+  uploadId: 1070774

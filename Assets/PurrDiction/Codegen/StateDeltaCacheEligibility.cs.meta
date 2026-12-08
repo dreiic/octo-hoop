@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: c1f789bf364f9a44cbd7cbedf93e54ae
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Codegen/StateDeltaCacheEligibility.cs
+  uploadId: 1070774

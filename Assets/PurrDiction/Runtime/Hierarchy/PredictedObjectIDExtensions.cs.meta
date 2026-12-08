@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: 7319a93404444f1781e0de9998ae07fc
+timeCreated: 1754838536
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Hierarchy/PredictedObjectIDExtensions.cs
+  uploadId: 1070774

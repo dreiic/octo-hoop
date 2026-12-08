@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26dcbe1d53eb64b0381af169922376e8, type: 3}
+  m_Name: Stage13
+  m_EditorClassIdentifier: Assembly-CSharp::OctoHook.Generation.LevelPattern
+  motif: 4
+  hookCount: 3
+  minimumWindow: 0.24733946
+  openingScale: 0.83255047
+  movingHook: 1
+  spoon: 0
+  rebound: 0
+  air: 0
+  gate: 1
+  lowTray: 0
+  instruction: Release, then hold to catch the next ring
+  title: Moving Marathon
+  spread: 0.52660555
+  difficulty: 0.52660555

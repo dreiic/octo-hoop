@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 33854dc0789e6764d8442bdf46f951b4
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/Core/DesyncPolicy.cs
+  uploadId: 1070774

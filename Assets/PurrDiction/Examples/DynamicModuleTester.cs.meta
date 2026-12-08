@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 289e82a6d9a78ff42aa7c5999fe75add
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Examples/DynamicModuleTester.cs
+  uploadId: 1070774

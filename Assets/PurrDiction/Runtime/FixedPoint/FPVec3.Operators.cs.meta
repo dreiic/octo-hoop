@@ -1,0 +1,10 @@
+﻿fileFormatVersion: 2
+guid: df732817997c4b14bc4b90c52bf2ab5b
+timeCreated: 1760437020
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Runtime/FixedPoint/FPVec3.Operators.cs
+  uploadId: 1070774

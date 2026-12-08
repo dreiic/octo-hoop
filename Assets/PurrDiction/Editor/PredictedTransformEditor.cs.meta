@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 1ff07cdb6dcdbe744a422cbbc9f90361
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329734
+  packageName: 'PurrDiction: Client Side Prediction For PurrNet'
+  packageVersion: v1.6.0
+  assetPath: Assets/PurrDiction/Editor/PredictedTransformEditor.cs
+  uploadId: 1070774

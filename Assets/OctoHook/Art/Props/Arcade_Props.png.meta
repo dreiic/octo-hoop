@@ -1,0 +1,465 @@
+fileFormatVersion: 2
+guid: 7be0298d4bb4f403a8f0fc58247e60c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4095365206590592599
+    second: Arcade_Props_0
+  - first:
+      213: 6376812128809836098
+    second: Arcade_Props_1
+  - first:
+      213: -4859016553329805462
+    second: Arcade_Props_2
+  - first:
+      213: 133945300871889398
+    second: Arcade_Props_3
+  - first:
+      213: 5536268348146452687
+    second: Arcade_Props_4
+  - first:
+      213: 6474975775828708637
+    second: Arcade_Props_5
+  - first:
+      213: -756438267449460220
+    second: Arcade_Props_6
+  - first:
+      213: 3268074399683472329
+    second: Arcade_Props_7
+  - first:
+      213: -7007153993143427636
+    second: Arcade_Props_8
+  - first:
+      213: -1390862294230614120
+    second: Arcade_Props_9
+  - first:
+      213: -8217572657731393818
+    second: Arcade_Props_10
+  - first:
+      213: 8330335198409361734
+    second: Arcade_Props_11
+  - first:
+      213: -4481903109698628585
+    second: Arcade_Props_12
+  - first:
+      213: -2270827852618248819
+    second: Arcade_Props_13
+  - first:
+      213: -5887654984248686815
+    second: Arcade_Props_14
+  - first:
+      213: -3913630208828975106
+    second: Arcade_Props_15
+  - first:
+      213: -3343714344954079223
+    second: Arcade_Props_16
+  - first:
+      213: 567905311806912382
+    second: Arcade_Props_17
+  - first:
+      213: -7785397944898871079
+    second: Arcade_Props_18
+  - first:
+      213: -6595647739614604480
+    second: Arcade_Props_19
+  - first:
+      213: 1584665764147455467
+    second: Arcade_Props_20
+  - first:
+      213: -1331911652806542638
+    second: Arcade_Props_21
+  - first:
+      213: 5037815358233229170
+    second: Arcade_Props_22
+  - first:
+      213: 5757206925788959468
+    second: Arcade_Props_23
+  - first:
+      213: 8689827743219628957
+    second: Arcade_Props_24
+  - first:
+      213: 5999531378400683888
+    second: Arcade_Props_25
+  - first:
+      213: -2374038210592583177
+    second: Arcade_Props_26
+  - first:
+      213: 1938777494377982945
+    second: Arcade_Props_27
+  - first:
+      213: 1603647106157176326
+    second: Arcade_Props_28
+  - first:
+      213: 3674234259673141031
+    second: Arcade_Props_29
+  - first:
+      213: 2982836081058034090
+    second: Arcade_Props_30
+  - first:
+      213: -1374427720593342737
+    second: Arcade_Props_31
+  - first:
+      213: -4168740358461655125
+    second: Arcade_Props_32
+  - first:
+      213: -5194676913403664556
+    second: Arcade_Props_33
+  - first:
+      213: 775562885175111903
+    second: Arcade_Props_34
+  - first:
+      213: -3884021750080291386
+    second: Arcade_Props_35
+  - first:
+      213: 270375338114391818
+    second: Arcade_Props_36
+  - first:
+      213: 9072603836885473394
+    second: Arcade_Props_37
+  - first:
+      213: -3042880656623912675
+    second: Arcade_Props_38
+  - first:
+      213: 7716286984109439451
+    second: Arcade_Props_39
+  - first:
+      213: -4692513166004261785
+    second: Arcade_Props_40
+  - first:
+      213: 2537785930939727109
+    second: Arcade_Props_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ladle
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f50ecb23b86ca491eb4aa1c46de2f51c
+      internalID: -243456680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WoodenSpoon
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d8814b0bb014d2a835b8538430fcdf
+      internalID: 974517960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CorkFulcrum
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 836
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef17e5dc56314eb7be65f13fdff8709
+      internalID: 211721716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EmptyGlass
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e543bd8c34a24486bc641c49d3568db
+      internalID: 1316123756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KitchenPlatform
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d70ed2fb2018e4da1902ec3685bde760
+      internalID: 51386350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterDrop
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 418
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257501169c8f5466187b3b53201fa9a7
+      internalID: -2085463604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WallHook
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697b288a1e1d74f05a49c5235ed40a93
+      internalID: -1097405765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SoapBottle
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4fcd46d83202418180b4b1beb1da24e
+      internalID: -1544899025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PottedPlant
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 0
+        width: 418
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ba71b0ad7894643997a7a703ff51b6
+      internalID: -57393880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0dc2567be8797468daadfe76be18f8b7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CorkFulcrum: 211721716
+      EmptyGlass: 1316123756
+      KitchenPlatform: 51386350
+      Ladle: -243456680
+      PottedPlant: -57393880
+      SoapBottle: -1544899025
+      WallHook: -1097405765
+      WaterDrop: -2085463604
+      WoodenSpoon: 974517960
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
